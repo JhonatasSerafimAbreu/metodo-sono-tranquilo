@@ -131,6 +131,34 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 .barra .btn{flex:1;padding:14px 18px;font-size:16px;min-height:50px}
 @media(min-width:760px){.app{padding-top:20px}.capa{padding:40px 36px 32px}}
 
+/* ===== Conversao ===== */
+.trust-bar{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:10px 16px;font-size:13px;font-weight:700;color:var(--azul2);margin-bottom:14px}
+.trust-bar i{font-style:normal;color:var(--verde)}
+.oferta-sub{color:rgba(255,255,255,.85);text-align:center;font-size:15px;margin:8px auto 0;max-width:340px}
+.tabela{list-style:none;display:grid;gap:7px;margin:4px 0 16px;padding:0}
+.tabela li{display:flex;justify-content:space-between;gap:10px;background:rgba(255,255,255,.08);border-radius:10px;padding:9px 12px;font-size:14.5px;align-items:center}
+.tabela li b{font-weight:700}
+.tabela .risc{opacity:.65;text-decoration:line-through;white-space:nowrap}
+.tabela .chip{background:var(--verde);color:#fff;font-weight:800;font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.tabela .tot{background:rgba(255,255,255,.14);font-weight:800}
+.tabela .tot s{opacity:.7}
+.garantia-box{display:flex;gap:16px;align-items:center;background:#fff;border:2px solid var(--verde);border-radius:18px;padding:18px;margin-top:22px}
+.garantia-box .sel{flex:0 0 64px;height:64px;border-radius:50%;background:var(--verde);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:22px;line-height:1}
+.garantia-box .sel small{font-size:9.5px}
+.garantia-box b{color:var(--azul)}
+.garantia-box p{font-size:14.5px;color:var(--muted);margin:4px 0 0}
+.urgente{text-align:center;font-size:13.5px;font-weight:800;color:#f6c07f;letter-spacing:.02em;margin:-6px 0 14px}
+.passos{display:grid;gap:10px}
+.passos .p{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.passos .num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--lav);color:var(--azul2);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+.passos b{color:var(--azul)}
+.passos p{font-size:14px;color:var(--muted);margin:2px 0 0}
+.stars{text-align:center;font-size:15px;color:var(--txt);margin:0 0 10px}
+.stars b{color:var(--azul)}
+.seguro ul.check{list-style:none;padding:0}
+.seguro ul.check li{padding-left:26px;position:relative;margin:7px 0}
+.seguro ul.check li:before{content:"✓";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center}
+
 /* ===== Depoimentos (carrossel de prints) ===== */
 .depo{margin-top:26px}
 .depo h3{font-size:23px;margin-bottom:4px}
@@ -305,6 +333,7 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 
  <!-- Resultado + oferta -->
  <section class="tela" id="t-res">
+   <div class="trust-bar rev" style="--d:0ms"><i>✦</i> +2.500 famílias já criaram a rotina <i>✦</i> Guia em PDF <i>✦</i> Garantia de 7 dias</div>
   <div class="res-topo cab rev" style="--d:0ms">
    <span class="selo">Seu plano está pronto</span>
    <p class="idade-l" id="r-idade"></p>
@@ -327,9 +356,19 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
    <div id="r-mods"></div>
   </div>
 
+  <div class="bloco rev" style="--d:400ms">
+   <h3>Como funciona: 3 passos simples</h3>
+   <div class="passos">
+    <div class="p"><span class="num">1</span><div><b>Reserve o seu guia</b><p>Pagamento seguro no Pix ou no cartão, em menos de 2 minutos.</p></div></div>
+    <div class="p"><span class="num">2</span><div><b>Receba o PDF no seu e-mail</b><p>Acesso imediato para ler no celular quando quiser.</p></div></div>
+    <div class="p"><span class="num">3</span><div><b>Aplique a rotina da idade hoje mesmo</b><p>Siga o passo a passo do seu módulo e ajuste com calma, no seu ritmo.</p></div></div>
+   </div>
+  </div>
+
   <div class="oferta rev" id="oferta" style="--d:500ms">
-   <div class="pop">Oferta de lançamento</div>
+   <div class="pop">Oferta de lançamento · por tempo limitado</div>
    <h3>Método Sono Tranquilo</h3>
+    <p class="oferta-sub">O plano completo para noites consolidadas e sonecas previsíveis, ajustado para a idade do seu bebê.</p>
    <div class="mock" aria-label="Guia em PDF: capa no celular e página da rotina da noite">
     <div class="mock-in">
      <div class="folha"><small>Módulo 1 · Noites</small><b>Rotina da noite</b><ul><li><span>19h00</span>Banho morno</li><li><span>19h20</span>Pijama e luz baixa</li><li><span>19h30</span>Mamada</li><li><span>19h45</span>Música e berço</li></ul></div>
@@ -337,18 +376,22 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
     </div>
    </div>
    <div class="mock etq" style="margin-top:0"><span>Guia em PDF</span></div>
-   <div class="valor" id="valor"><s>De R$ 197</s><strong id="preco-n">R$ 197</strong><span>pagamento único no Pix ou no cartão, à vista ou parcelado</span><br><span class="eco">Você economiza R$ 150</span></div>
-   <ul class="inclui">
-    <li>Módulo 1: Noites</li>
-    <li>Módulo 2: Sonecas</li>
-    <li>Módulo 3: Regressões e fases difíceis</li>
-    <li><b>Bônus grátis:</b> versão para 2 a 4 anos</li>
-    <li>Guia em PDF, com modelos de rotina e checklists</li>
-    <li>Acesso imediato, pelo celular ou computador</li>
+   <ul class="tabela">
+    <li><span><b>Guia completo</b> — módulos de Noites, Sonecas e Regressões + caderno de exercícios</span><span class="risc">R$ 147</span></li>
+    <li><span><b>Bônus:</b> Sono de 2 a 4 anos</span><span><span class="chip">Grátis hoje</span> <span class="risc">R$ 67</span></span></li>
+    <li><span><b>Modelos prontos:</b> rotinas, checklists e diário de 14 noites</span><span class="risc">R$ 29</span></li>
+    <li><span>Acesso pelo celular ou computador, para sempre</span><span class="risc">R$ 29</span></li>
+    <li class="tot"><span>Valor total</span><span><s>R$ 272</s> <b>R$ 47</b></span></li>
    </ul>
-   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano por R$ 47</a>
-   <div class="garantia"><div class="sel">7<small>DIAS</small></div><div><b>Garantia de 7 dias.</b> Se achar que não é para você, peça o reembolso dentro de 7 dias e devolvemos 100% do valor.</div></div>
+   <p class="urgente">Oferta de lançamento · por tempo limitado</p>
+   <div class="valor" id="valor"><s>De R$ 272</s><strong id="preco-n">R$ 272</strong><span>pagamento único no Pix ou no cartão, à vista ou parcelado</span><br><span class="eco">Você economiza R$ 225</span></div>
+   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano com garantia de 7 dias</a>
   </div>
+
+   <div class="garantia-box">
+    <div class="sel">7<small>DIAS</small></div>
+    <div><b>Garantia incondicional de 7 dias.</b><p>Leia o guia, aplique a rotina. Se achar que não é para você, peça o reembolso dentro de 7 dias e devolvemos 100% do valor. Sem perguntas, sem burocracia.</p></div>
+   </div>
 
   <div class="bloco">
    <h3>Um método que respeita o seu bebê</h3>
@@ -374,7 +417,7 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
    <h3>Perguntas frequentes</h3>
    <details><summary>Meu bebê vai chorar?</summary><p>Um pouco de choro pode acontecer, porque toda mudança é novidade para o bebê. A ideia é ter menos lágrimas para todo mundo, com você presente. Você escolhe o ritmo e pode ir mais devagar quando quiser.</p></details>
    <details><summary>Em quanto tempo vejo resultado?</summary><p>Depende de cada bebê, da idade e da rotina da casa. O método não promete horas de sono: ele dá um plano claro para você criar uma rotina e ajustar com calma.</p></details>
-   <details><summary>Serve para o meu caso?</summary><p>Serve para bebês que mamam no peito ou na mamadeira, gêmeos, bebês na creche, quem divide o quarto, usa chupeta ou já tentou outros métodos.</p></details>
+   <details><summary>Serve para o meu caso?</summary><p>O método foi feito para se adaptar à sua família. Serve para você se:</p><ul class="check"><li>Seu bebê mama no peito ou na mamadeira</li><li>Você tem gêmeos ou um bebê só</li><li>Ele vai para a creche ou fica com você o dia todo</li><li>Vocês dividem o quarto ou ele tem quarto próprio</li><li>Ele usa chupeta (ou nunca usou)</li><li>Você já tentou outros métodos sem sucesso</li><li>Você quer um caminho mais gradual ou mais direto</li></ul></details>
    <details><summary>Como recebo o acesso?</summary><p>Logo após a compra, você recebe por e-mail o acesso ao guia em PDF. Leia quando e quantas vezes quiser.</p></details>
    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro desse prazo e devolvemos 100% do valor.</p></details>
    <details><summary>Ainda tenho dúvidas</summary><p>Fale com o suporte pelo e-mail <a href="mailto:suporte@metodosonotranquilo.online">suporte@metodosonotranquilo.online</a>.</p></details>
@@ -382,6 +425,7 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 
   <div class="depo">
    <h3>Quem já usou, conta melhor</h3>
+    <p class="stars">⭐⭐⭐⭐⭐ <b>4,8/5</b> — mães que já aplicaram o método</p>
    <p class="sub">Arraste para o lado e veja os prints 💬</p>
    <div class="depo-track">
     <div class="print"><img src="depo/print1.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
@@ -393,8 +437,8 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
   </div>
 
 
-  <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct" style="margin-top:22px">Quero meu plano por R$ 47</a>
-  <p class="nota">Pix ou cartão · Garantia de 7 dias · Acesso imediato</p>
+  <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct" style="margin-top:22px">Quero o plano com garantia de 7 dias</a>
+  <p class="nota">🔒 Compra segura · Pix ou cartão · Acesso imediato</p>
 
   <div class="rodape">
    Conteúdo educativo. Resultados variam de bebê para bebê.<br>
@@ -406,7 +450,7 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 </div>
 
 <div class="barra" id="barra-fixa">
- <div class="in"><div class="p"><s>R$ 197</s><b>R$ 47</b></div><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano</a></div>
+ <div class="in"><div class="p"><s>R$ 272</s><b>R$ 47</b></div><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano</a></div>
 </div>
 
 <script>
@@ -562,7 +606,7 @@ function preco(){
  const v=$('valor'),pn=$('preco-n');let feito=false;
  const roda=()=>{if(feito)return;feito=true;v.classList.add('vista');
   if(calmo){pn.textContent='R$ 47';return}
-  const t0=performance.now();(function c(t){const p=Math.min(1,(t-t0)/1100),x=Math.round(197-150*(1-Math.pow(1-p,3)));pn.textContent='R$ '+x;if(p<1)requestAnimationFrame(c);else{pn.textContent='R$ 47';vibra(12);S.moeda()}})(t0)};
+  const t0=performance.now();(function c(t){const p=Math.min(1,(t-t0)/1100),x=Math.round(272-225*(1-Math.pow(1-p,3)));pn.textContent='R$ '+x;if(p<1)requestAnimationFrame(c);else{pn.textContent='R$ 47';vibra(12);S.moeda()}})(t0)};
  if('IntersectionObserver' in window){const ob=new IntersectionObserver(es=>{if(es[0].isIntersecting){roda();ob.disconnect()}},{threshold:.5});ob.observe(v)}else roda();
  setTimeout(()=>{if(!feito)pn.textContent='R$ 47'},15000);
 }
