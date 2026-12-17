@@ -1,0 +1,15 @@
+@page { size: A4; margin: 18mm 16mm; }
+html, body { max-width:none !important; margin:0 !important; padding:0 !important; }
+body { font-family: "Nunito", "Segoe UI", Arial, sans-serif; color:#2b2f4a; font-size:11pt; line-height:1.5; }
+h1 { color:#2e3a6b; font-size:24pt; margin:0 0 6mm; }
+h2 { color:#5b4b8a; font-size:15pt; border-bottom:2px solid #e9dcc0; padding-bottom:2mm; margin-top:8mm; }
+h3 { color:#2e3a6b; font-size:12.5pt; }
+table { border-collapse:collapse; width:100%; margin:3mm 0; font-size:10pt; page-break-inside:avoid; }
+th { background:#2e3a6b; color:#fff; text-align:left; padding:2mm; }
+td { border-bottom:1px solid #ddd; padding:2mm; }
+tr:nth-child(even) td { background:#f6f2fb; }
+.abertura { page-break-before:always; page-break-after:always; height:261mm; position:relative; margin:0; }
+.abertura img { width:100%; height:100%; object-fit:cover; }
+.abertura .t { position:absolute; top:22mm; left:0; right:0; text-align:center; font-size:30pt; font-weight:800; color:#2e3a6b; }
+.capitulo { page-break-before:always; }
+ul li { margin:1mm 0; }

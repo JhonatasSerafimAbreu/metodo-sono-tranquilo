@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>M��todo Sono Tranquilo</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  @page { size: A4; margin: 18mm 16mm; }
+  html, body { max-width:none !important; margin:0 !important; padding:0 !important; }
+  body { font-family: "Nunito", "Segoe UI", Arial, sans-serif; color:#2b2f4a; font-size:11pt; line-height:1.5; }
+  h1 { color:#2e3a6b; font-size:24pt; margin:0 0 6mm; }
+  h2 { color:#5b4b8a; font-size:15pt; border-bottom:2px solid #e9dcc0; padding-bottom:2mm; margin-top:8mm; }
+  h3 { color:#2e3a6b; font-size:12.5pt; }
+  table { border-collapse:collapse; width:100%; margin:3mm 0; font-size:10pt; page-break-inside:avoid; }
+  th { background:#2e3a6b; color:#fff; text-align:left; padding:2mm; }
+  td { border-bottom:1px solid #ddd; padding:2mm; }
+  tr:nth-child(even) td { background:#f6f2fb; }
+  .abertura { page-break-before:always; page-break-after:always; height:261mm; position:relative; margin:0; }
+  .abertura img { width:100%; height:100%; object-fit:cover; }
+  .abertura .t { position:absolute; top:22mm; left:0; right:0; text-align:center; font-size:30pt; font-weight:800; color:#2e3a6b; }
+  .capitulo { page-break-before:always; }
+  ul li { margin:1mm 0; }
+  </style>
+</head>
+<body>
+<div class="abertura">
+<img src="../imagens/01-capa.png" alt="">
+<div class="t">
+Método Sono Tranquilo
+</div>
+</div>
+<div class="abertura">
+<img src="../imagens/02-comece-aqui.png" alt="">
+<div class="t">
+Comece aqui
+</div>
+</div>
+<section id="método-sono-tranquilo" class="capitulo">
+<h1>Método Sono Tranquilo</h1>
+<h3 id="guia-prático-de-sono-para-bebês-de-5-a-24-meses">Guia prático de sono para bebês de 5 a 24 meses</h3>
+<h2 id="boas-vindas">Boas-vindas</h2>
+<p>Se você abriu este guia, provavelmente anda dormindo pouco. Respire: dificuldade de sono é uma das queixas mais comuns das famílias com bebês, e quase sempre melhora com três coisas simples: <strong>horários que respeitam o cansaço do bebê, uma rotina previsível e um jeito consistente de responder ao choro</strong>.</p>
+<p>Este guia não promete um número de horas de sono. Cada bebê tem seu ritmo. O que ele entrega é um plano claro, passo a passo, para a sua família dormir melhor do jeito que fizer sentido para vocês.</p>
+<h2 id="como-usar-este-guia">Como usar este guia</h2>
+<ol type="1">
+<li>Leia este capítulo inteiro, principalmente <strong>Sono seguro</strong> e <strong>Quando procurar o pediatra</strong>.</li>
+<li>Leia o <strong>Módulo 1 (Noites)</strong> antes de mudar qualquer coisa. É a base.</li>
+<li>Faça os exercícios do <strong>Caderno de exercícios</strong> (diário de 3 dias, plano da rotina, plano da noite).</li>
+<li>Comece pelas noites. Ajuste as sonecas (<strong>Módulo 2</strong>) a partir do 3º ou 4º dia.</li>
+<li>Guarde o <strong>Módulo 3 (Regressões)</strong> para quando algo sair do lugar: dentes, viagem, doença, salto de desenvolvimento.</li>
+<li>Tem um filho de 2 a 4 anos? O <strong>bônus</strong> é para ele.</li>
+</ol>
+<p>Dê pelo menos <strong>2 semanas</strong> de consistência antes de concluir que algo não funciona.</p>
+<h2 id="índice">Índice</h2>
+<ul>
+<li>Comece aqui (este capítulo)</li>
+<li>Módulo 1: Noites</li>
+<li>Módulo 2: Sonecas</li>
+<li>Módulo 3: Regressões e imprevistos</li>
+<li>Caderno de exercícios: diário, checklists e planos</li>
+<li>Bônus: Sono de 2 a 4 anos</li>
+</ul>
+<h2 id="antes-de-começar-confira-com-o-pediatra">Antes de começar: confira com o pediatra</h2>
+<p>Converse com o pediatra antes de mudar a rotina de sono, principalmente se:</p>
+<ul>
+<li>o bebê tem menos de 6 meses, nasceu prematuro ou tem alguma condição de saúde;</li>
+<li>você pretende reduzir ou tirar mamadas da noite;</li>
+<li>o ganho de peso foi motivo de conversa nas últimas consultas;</li>
+<li>o bebê ronca alto, parece respirar com esforço ou tem refluxo que atrapalha a alimentação.</li>
+</ul>
+<p>Este guia é educativo. Ele não substitui consulta, diagnóstico ou orientação do pediatra do seu filho.</p>
+<h2 id="sono-seguro-vale-para-todas-as-sonecas-e-noites">Sono seguro (vale para todas as sonecas e noites)</h2>
+<p>Siga sempre estas regras, recomendadas pela Sociedade Brasileira de Pediatria e por entidades internacionais de pediatria:</p>
+<ul>
+<li><strong>Barriga para cima</strong>, sempre, em todo sono. Quando o bebê já rola sozinho para os dois lados, pode ficar na posição que encontrar, mas você continua colocando de barriga para cima.</li>
+<li><strong>Berço com colchão firme e plano</strong>, do tamanho exato do berço, coberto só com lençol de elástico.</li>
+<li><strong>Berço vazio</strong>: sem travesseiro, protetor de berço, edredom, cobertor solto, almofada, posicionador ou bichinho de pelúcia no primeiro ano.</li>
+<li><strong>Mesmo quarto, cama separada</strong>: o ideal é o berço no quarto dos pais pelo menos nos primeiros 6 meses. Não durma com o bebê na sua cama, no sofá ou na poltrona.</li>
+<li><strong>Nada de dormir sentado</strong> em bebê-conforto, cadeirinha, balanço ou carrinho fora do uso no carro ou no passeio. Chegou em casa e dormiu? Passe para o berço.</li>
+<li><strong>Sem enrolar (charutinho) quando ele começar a tentar rolar.</strong> Use saco de dormir no tamanho certo, com braços livres.</li>
+<li><strong>Quarto fresco</strong>, sem excesso de roupa e sem gorro para dormir. Toque na nuca: se estiver suada, tire uma camada.</li>
+<li><strong>Ambiente sem fumaça</strong>, em casa e no carro.</li>
+<li>Chupeta para dormir pode ser oferecida; se cair durante o sono, não precisa recolocar. Nunca prenda a chupeta em cordão ou prendedor no berço.</li>
+</ul>
+<h2 id="quando-procurar-o-pediatra-ou-o-pronto-socorro">Quando procurar o pediatra ou o pronto-socorro</h2>
+<p><strong>Procure atendimento de urgência</strong> se o bebê:</p>
+<ul>
+<li>tiver pausas na respiração, ficar roxo ou muito pálido, ou respirar com muito esforço (costelas afundando, gemido a cada respiração);</li>
+<li>estiver muito molinho, difícil de acordar ou sem reagir como de costume;</li>
+<li>tiver menos de 3 meses e apresentar febre (37,8 °C ou mais);</li>
+<li>tiver convulsão;</li>
+<li>recusar líquidos e mostrar sinais de desidratação (fralda seca por muitas horas, boca seca, choro sem lágrima).</li>
+</ul>
+<p><strong>Marque consulta</strong> se o bebê:</p>
+<ul>
+<li>ronca alto quase todas as noites, dorme de boca aberta ou com o pescoço esticado para trás;</li>
+<li>chora de um jeito diferente do normal, como se fosse dor, e não se acalma com colo;</li>
+<li>puxa a orelha, tem febre ou está doente há mais de alguns dias;</li>
+<li>vomita com frequência, arqueia as costas ao mamar ou não ganha peso;</li>
+<li>continua acordando muitas vezes mesmo depois de 2 a 3 semanas de rotina consistente.</li>
+</ul>
+<h2 id="e-você">E você?</h2>
+<p>Noites mal dormidas pesam. Se você se sente triste, sem esperança, sem vontade de cuidar de si ou do bebê na maior parte dos dias, por mais de duas semanas, fale com seu médico ou procure a unidade de saúde. Se tiver pensamentos de se machucar, ligue para o CVV no <strong>188</strong> (24 horas, grátis) ou procure um pronto-socorro. Pedir ajuda faz parte de cuidar bem do seu filho.</p>
+<h2 id="combinados-da-casa">Combinados da casa</h2>
+<p>Antes de começar, sentem juntos (quem cuida do bebê à noite) e combinem:</p>
+<ul>
+<li>qual é o objetivo (ex.: “o bebê dormir no berço”, “acordar menos”, “a gente se revezar”);</li>
+<li>qual método do Módulo 1 vocês vão usar;</li>
+<li>quem atende o bebê em cada noite;</li>
+<li>que vão manter o plano por 2 semanas antes de mudar.</li>
+</ul>
+<p>Consistência entre os adultos vale mais do que qualquer técnica.</p>
+</section>
+<div class="abertura">
+<img src="../imagens/03-noites.png" alt="">
+<div class="t">
+Módulo 1: Noites
+</div>
+</div>
+<section id="módulo-1-noites" class="capitulo">
+<h1>Módulo 1: Noites</h1>
+<h2 id="por-que-o-bebê-acorda-à-noite">1.1 Por que o bebê acorda à noite</h2>
+<p>Todo mundo, adulto ou bebê, dorme em <strong>ciclos</strong>. No fim de cada ciclo, o cérebro quase acorda: a gente vira de lado, ajeita o travesseiro e volta a dormir sem nem lembrar. No bebê os ciclos são mais curtos, então esses “quase despertares” acontecem várias vezes por noite.</p>
+<p>O problema não é acordar. É <strong>não conseguir voltar a dormir sozinho</strong>. Se o bebê só pega no sono mamando, no colo ou balançando, quando ele quase acorda e percebe que aquilo sumiu, ele chama você para recomeçar. Isso se chama <strong>associação de sono</strong>: aquilo de que o bebê precisa para adormecer.</p>
+<p>O objetivo deste módulo é que o bebê aprenda a adormecer <strong>no berço, com você por perto do jeito que vocês escolherem</strong>, para que consiga emendar os ciclos.</p>
+<h2 id="quanto-sono-é-esperado">1.2 Quanto sono é esperado</h2>
+<p>Faixas de referência para 24 horas (noite + sonecas). Cada bebê é diferente; use como guia, não como meta.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Idade</th>
+<th>Sono total em 24 h (aprox.)</th>
+<th>Sonecas por dia (aprox.)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5 a 6 meses</td>
+<td>12 a 16 h</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>7 a 9 meses</td>
+<td>12 a 15 h</td>
+<td>2 a 3</td>
+</tr>
+<tr class="odd">
+<td>10 a 12 meses</td>
+<td>12 a 15 h</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>13 a 18 meses</td>
+<td>11 a 14 h</td>
+<td>1 a 2</td>
+</tr>
+<tr class="odd">
+<td>19 a 24 meses</td>
+<td>11 a 14 h</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Se o seu bebê dorme um pouco menos, mas acorda bem-humorado e se desenvolve bem, provavelmente está tudo certo. Na dúvida, pergunte ao pediatra.</p>
+<h2 id="a-hora-de-dormir-e-a-hora-de-acordar">1.3 A hora de dormir e a hora de acordar</h2>
+<ul>
+<li><strong>Hora de acordar fixa</strong> (ex.: entre 6h30 e 7h30), todos os dias, inclusive no fim de semana. É ela que organiza o dia inteiro.</li>
+<li><strong>Hora de dormir</strong> costuma cair entre 18h30 e 20h30. O sinal certo é o cansaço: bocejo, olhar parado, coçar os olhos, ficar manhoso.</li>
+<li><strong>Deitar tarde demais costuma piorar a noite.</strong> Bebê cansado demais fica agitado, briga com o sono e acorda mais. Se a noite está ruim, teste adiantar a hora de dormir em 15 a 30 minutos.</li>
+</ul>
+<h2 id="rotina-da-noite-20-a-30-minutos">1.4 Rotina da noite (20 a 30 minutos)</h2>
+<p>Sempre na mesma ordem, todo dia. A repetição avisa o corpo do bebê que o sono está chegando. Exemplo:</p>
+<ol type="1">
+<li>Banho morno (não precisa ser todo dia; pode ser um paninho no rosto e mãos)</li>
+<li>Fralda e pijama</li>
+<li><strong>Mamada ou mamadeira no quarto, com luz acesa baixa</strong> (assim o bebê não adormece mamando)</li>
+<li>Escovar os dentes / limpar a gengiva</li>
+<li>Livrinho ou música calma (1 ou 2)</li>
+<li>Luz apagada, ruído branco ligado, uma frase de sempre (“Boa noite, te amo, amanhã a gente brinca”)</li>
+<li><strong>No berço acordado</strong>, calmo e sonolento</li>
+</ol>
+<p>O passo mais importante é o 7. Se o bebê dormir no peito ou no colo no fim da rotina, acorde-o de leve antes de colocar no berço.</p>
+<h2 id="quarto-que-ajuda-a-dormir">1.5 Quarto que ajuda a dormir</h2>
+<ul>
+<li><strong>Escuro</strong>: quanto mais escuro, melhor (cortina blackout ou papel escuro na janela). Para as trocas da madrugada, uma luz fraca e alaranjada.</li>
+<li><strong>Ruído branco</strong> contínuo, em volume baixo (como um chuveiro ligado), longe do berço, a noite toda. Desligue de manhã.</li>
+<li><strong>Fresco</strong>, sem excesso de roupa. Saco de dormir no tamanho certo.</li>
+<li><strong>Berço vazio</strong>, conforme a página de Sono seguro.</li>
+</ul>
+<h2 id="mamadas-da-noite">1.6 Mamadas da noite</h2>
+<p>Muitos bebês de 5 a 12 meses ainda precisam de uma ou mais mamadas noturnas. <strong>A decisão de reduzir ou tirar mamadas é sua junto com o pediatra</strong>, olhando o peso e a alimentação do bebê.</p>
+<p>O que este guia propõe, enquanto as mamadas existirem:</p>
+<ul>
+<li><strong>Separar mamar de dormir</strong>: a mamada da rotina acontece antes do livrinho, com luz acesa baixa.</li>
+<li><strong>Mamada da madrugada tranquila</strong>: luz fraca, pouca conversa, fralda só se estiver suja ou muito cheia, de volta ao berço acordado.</li>
+<li>Se o pediatra liberar a redução, diminua aos poucos (ex.: 1 a 2 minutos a menos no peito, ou 15 a 30 ml a menos na mamadeira, a cada 2 ou 3 noites).</li>
+</ul>
+<p>Dica: anote no diário a que horas o bebê acorda. Mamada por fome costuma acontecer em horário parecido e o bebê mama bem. Acordar a cada 1 hora e mamar 2 minutos costuma ser hábito de adormecer mamando, não fome.</p>
+<h2 id="ensinar-a-adormecer-no-berço-escolha-um-método">1.7 Ensinar a adormecer no berço: escolha UM método</h2>
+<p>Os três métodos abaixo funcionam. O que muda é o quanto você fica perto e quanto tempo leva. <strong>Escolha o que combina com sua família e com o temperamento do bebê, e mantenha.</strong></p>
+<p>Regras para qualquer método:</p>
+<ul>
+<li>Comece só com o bebê <strong>saudável</strong>, sem febre, sem vacina no mesmo dia, numa semana sem viagem.</li>
+<li>Choro faz parte da mudança, mas <strong>você sempre atende</strong>. Se o choro mudar de tom (dor, susto, vômito), pegue no colo, acolha e confira se está tudo bem.</li>
+<li>O método vale <strong>na hora de dormir e em todos os despertares</strong> da noite (exceto as mamadas combinadas com o pediatra).</li>
+<li>Antes das 5h, trate como noite. Depois das 6h, comece o dia.</li>
+</ul>
+<h3 id="método-a-a-cadeira-que-recua-o-mais-gradual">Método A: A Cadeira que Recua (o mais gradual)</h3>
+<p>Você fica no quarto e vai se afastando aos poucos ao longo dos dias.</p>
+<ul>
+<li><strong>Noites 1 a 3</strong>: cadeira colada ao berço. Você pode fazer carinho, pôr a mão na barriga, fazer “shhh”. Quando ele dormir, saia.</li>
+<li><strong>Noites 4 a 6</strong>: cadeira no meio do quarto. Toque só se ele estiver muito agitado; prefira a voz.</li>
+<li><strong>Noites 7 a 9</strong>: cadeira perto da porta. Só voz calma.</li>
+<li><strong>Noites 10 a 12</strong>: cadeira do lado de fora, porta aberta, ele ouvindo sua voz de vez em quando.</li>
+<li>Se ele ficar de pé, deite-o de volta uma vez, com calma, e volte para a cadeira.</li>
+</ul>
+<p>Leva mais tempo, mas costuma ter menos choro de uma vez. Bom para bebês sensíveis e para pais que não se sentem bem saindo do quarto.</p>
+<h3 id="método-b-as-visitas-curtas-intervalos-que-aumentam">Método B: As Visitas Curtas (intervalos que aumentam)</h3>
+<p>Você coloca no berço, sai e volta para visitas rápidas.</p>
+<ol type="1">
+<li>Rotina, berço acordado, frase de boa-noite, saia.</li>
+<li>Se chorar, espere o tempo da tabela antes da primeira visita.</li>
+<li>Na visita: entre, fale baixo, toque rapidamente (máximo 1 minuto), <strong>não pegue no colo</strong>, saia mesmo se ele ainda chorar.</li>
+<li>Aumente a espera até a visita seguinte, conforme a tabela. Se ele parar e recomeçar, recomece pela espera da carreira.</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Noite</th>
+<th>1ª espera</th>
+<th>2ª espera</th>
+<th>Próximas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>3 min</td>
+<td>5 min</td>
+<td>10 min</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>5 min</td>
+<td>10 min</td>
+<td>12 min</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>10 min</td>
+<td>12 min</td>
+<td>15 min</td>
+</tr>
+<tr class="even">
+<td>4 em diante</td>
+<td>12 min</td>
+<td>15 min</td>
+<td>15 min</td>
+</tr>
+</tbody>
+</table>
+<p>Se esses tempos parecerem longos para você, use metade deles. O que importa é <strong>aumentar aos poucos e manter o mesmo padrão</strong>. Costuma dar resultado mais rápido. Bom para bebês que ficam mais agitados com os pais no quarto.</p>
+<h3 id="método-c-tira-e-põe-para-bebês-maiores-de-8-meses-que-gostam-de-colo">Método C: Tira e Põe (para bebês maiores de 8 meses que gostam de colo)</h3>
+<ul>
+<li>Bebê no berço acordado. Se chorar forte, pegue no colo <strong>só até acalmar</strong> (não até dormir) e devolva ao berço.</li>
+<li>Repita quantas vezes precisar. Nas primeiras noites podem ser muitas.</li>
+<li>A cada noite, tente acalmar com menos colo: primeiro só a mão, depois só a voz.</li>
+</ul>
+<p>Cansa mais os pais, mas é muito acolhedor. Funciona melhor com dois adultos se revezando.</p>
+<h2 id="o-que-esperar-nas-primeiras-noites">1.8 O que esperar nas primeiras noites</h2>
+<ul>
+<li><strong>Noites 1 e 2</strong>: geralmente as mais difíceis. É normal levar bastante tempo para dormir.</li>
+<li><strong>Noites 3 a 5</strong>: costuma melhorar. Muitas famílias percebem uma “piora” na 3ª ou 4ª noite, como um teste. Mantenha o plano.</li>
+<li><strong>Semana 2</strong>: a nova forma de dormir vai ficando natural.</li>
+</ul>
+<p>Se depois de 2 semanas de consistência nada mudou, volte à página <strong>Quando procurar o pediatra</strong> e marque uma consulta: pode haver algo físico atrapalhando (refluxo, dor de ouvido, alergia, ronco).</p>
+<h2 id="acordar-cedo-demais-antes-das-6h">1.9 Acordar cedo demais (antes das 6h)</h2>
+<ul>
+<li>Trate como noite: escuro, ruído branco, mesmo método, sem luz nem brincadeira.</li>
+<li>Só “comece o dia” a partir do horário combinado, com luz, música e um “Bom dia!” animado.</li>
+<li>Confira: a hora de dormir está tarde? A última soneca está curta demais ou longe demais da noite? O quarto está claro de manhã?</li>
+</ul>
+<h2 id="erros-mais-comuns">1.10 Erros mais comuns</h2>
+<ul>
+<li>Mudar de método a cada noite.</li>
+<li>Um adulto faz o plano e o outro pega no colo para dormir.</li>
+<li>Deitar tarde achando que o bebê vai dormir mais.</li>
+<li>Deixar a mamada para o último passo da rotina.</li>
+<li>Começar o plano numa semana de vacina, viagem ou doença.</li>
+<li>Comparar com o filho da vizinha.</li>
+</ul>
+<h2 id="resumo-do-módulo">Resumo do módulo</h2>
+<ul>
+<li>Hora de acordar fixa, hora de dormir pelo cansaço.</li>
+<li>Rotina curta e sempre igual, mamada no começo.</li>
+<li>Berço acordado, quarto escuro e fresco, ruído branco.</li>
+<li>Um método escolhido, os dois adultos fazendo igual, por 2 semanas.</li>
+</ul>
+</section>
+<div class="abertura">
+<img src="../imagens/04-sonecas.png" alt="">
+<div class="t">
+Módulo 2: Sonecas
+</div>
+</div>
+<section id="módulo-2-sonecas" class="capitulo">
+<h1>Módulo 2: Sonecas</h1>
+<p>Comece este módulo <strong>depois de 3 ou 4 noites</strong> do Módulo 1. As sonecas costumam ser a última coisa a se ajeitar, e tudo bem.</p>
+<h2 id="a-janela-de-vigília">2.1 A janela de vigília</h2>
+<p><strong>Janela de vigília</strong> é o tempo que o bebê aguenta ficar acordado entre um sono e outro, contando do momento em que ele acorda até o momento em que volta a dormir.</p>
+<ul>
+<li>Janela curta demais: ele não está cansado, briga com a soneca e dorme pouco.</li>
+<li>Janela longa demais: ele passa do ponto, fica agitado e também dorme pouco.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Idade</th>
+<th>Janelas (aprox.)</th>
+<th>Nº de sonecas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5 a 6 meses</td>
+<td>2h a 2h30</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>7 a 8 meses</td>
+<td>2h30 a 3h</td>
+<td>2 a 3</td>
+</tr>
+<tr class="odd">
+<td>9 a 12 meses</td>
+<td>3h a 4h</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>13 a 18 meses</td>
+<td>3h30 a 5h30</td>
+<td>1 a 2</td>
+</tr>
+<tr class="odd">
+<td>19 a 24 meses</td>
+<td>5h a 6h antes da soneca; 4h a 5h antes da noite</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Regra prática: <strong>a primeira janela do dia costuma ser a menor e a última, a maior</strong>.</p>
+<h2 id="modelos-de-rotina">2.2 Modelos de rotina</h2>
+<p>Use como ponto de partida. Ajuste 15 minutos para mais ou para menos conforme os sinais do seu bebê.</p>
+<h3 id="a-6-meses-3-sonecas">5 a 6 meses (3 sonecas)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Horário</th>
+<th>O quê</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7h00</td>
+<td>Acorda, mama</td>
+</tr>
+<tr class="even">
+<td>9h00</td>
+<td>Soneca 1 (1h a 1h30)</td>
+</tr>
+<tr class="odd">
+<td>10h30</td>
+<td>Acorda, mama</td>
+</tr>
+<tr class="even">
+<td>12h45</td>
+<td>Soneca 2 (1h a 1h30)</td>
+</tr>
+<tr class="odd">
+<td>14h15</td>
+<td>Acorda, mama</td>
+</tr>
+<tr class="even">
+<td>16h30</td>
+<td>Soneca 3, curtinha (30 a 45 min)</td>
+</tr>
+<tr class="odd">
+<td>17h15</td>
+<td>Acorda, mama</td>
+</tr>
+<tr class="even">
+<td>18h45</td>
+<td>Rotina da noite</td>
+</tr>
+<tr class="odd">
+<td>19h15</td>
+<td>Dormindo</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a-9-meses-2-sonecas">7 a 9 meses (2 sonecas)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Horário</th>
+<th>O quê</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7h00</td>
+<td>Acorda, mama</td>
+</tr>
+<tr class="even">
+<td>9h45</td>
+<td>Soneca 1 (1h a 1h30)</td>
+</tr>
+<tr class="odd">
+<td>11h15</td>
+<td>Acorda, almoço</td>
+</tr>
+<tr class="even">
+<td>14h15</td>
+<td>Soneca 2 (1h a 1h30)</td>
+</tr>
+<tr class="odd">
+<td>15h45</td>
+<td>Acorda, lanche</td>
+</tr>
+<tr class="even">
+<td>18h45</td>
+<td>Rotina da noite</td>
+</tr>
+<tr class="odd">
+<td>19h15</td>
+<td>Dormindo</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a-12-meses-2-sonecas">10 a 12 meses (2 sonecas)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Horário</th>
+<th>O quê</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7h00</td>
+<td>Acorda</td>
+</tr>
+<tr class="even">
+<td>10h00</td>
+<td>Soneca 1 (1h)</td>
+</tr>
+<tr class="odd">
+<td>11h00</td>
+<td>Acorda, almoço</td>
+</tr>
+<tr class="even">
+<td>14h30</td>
+<td>Soneca 2 (1h a 1h30)</td>
+</tr>
+<tr class="odd">
+<td>16h00</td>
+<td>Acorda, lanche</td>
+</tr>
+<tr class="even">
+<td>19h00</td>
+<td>Rotina da noite</td>
+</tr>
+<tr class="odd">
+<td>19h30</td>
+<td>Dormindo</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a-24-meses-1-soneca">13 a 24 meses (1 soneca)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Horário</th>
+<th>O quê</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7h00</td>
+<td>Acorda</td>
+</tr>
+<tr class="even">
+<td>12h00</td>
+<td>Almoço</td>
+</tr>
+<tr class="odd">
+<td>12h30</td>
+<td>Soneca (1h30 a 2h30)</td>
+</tr>
+<tr class="even">
+<td>15h00</td>
+<td>Acorda, lanche</td>
+</tr>
+<tr class="odd">
+<td>19h00</td>
+<td>Rotina da noite</td>
+</tr>
+<tr class="even">
+<td>19h30</td>
+<td>Dormindo</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rotina-curta-da-soneca-5-a-10-minutos">2.3 Rotina curta da soneca (5 a 10 minutos)</h2>
+<p>Uma versão mini da rotina da noite:</p>
+<ol type="1">
+<li>Fralda</li>
+<li>Quarto escuro, ruído branco</li>
+<li>Saco de dormir</li>
+<li>Um livrinho ou uma música</li>
+<li>Frase de sempre e <strong>berço acordado</strong></li>
+</ol>
+<p>Use o <strong>mesmo método</strong> que você escolheu para a noite. Se depois de 45 a 60 minutos ele não dormir, tire do berço, saia do quarto e tente de novo um pouco mais cedo na próxima janela.</p>
+<h2 id="soneca-curta-o-cochilo-de-30-minutos">2.4 Soneca curta (o “cochilo de 30 minutos”)</h2>
+<p>Muito comum, principalmente na primeira e na última soneca. O que fazer:</p>
+<ol type="1">
+<li><strong>Espere 10 a 15 minutos</strong> antes de entrar. Muitos bebês resmungam e voltam a dormir sozinhos.</li>
+<li>Se ele chorar forte, use o seu método para tentar emendar por até 20 a 30 minutos.</li>
+<li>Não voltou a dormir? Tudo bem. Tire do berço e <strong>encurte a próxima janela em 15 a 30 minutos</strong>.</li>
+</ol>
+<p>Sonecas curtas costumam melhorar quando: o quarto está bem escuro, a janela está certa e o bebê já sabe adormecer sozinho à noite.</p>
+<h2 id="hora-de-mudar-o-número-de-sonecas">2.5 Hora de mudar o número de sonecas</h2>
+<h3 id="de-3-para-2-geralmente-entre-7-e-9-meses">De 3 para 2 (geralmente entre 7 e 9 meses)</h3>
+<p>Sinais: ele recusa a 3ª soneca por vários dias, ou a 3ª soneca empurra a noite para muito tarde. Como fazer: estique as janelas aos poucos, 15 minutos a cada 2 ou 3 dias, e <strong>adiante a hora de dormir</strong> em 30 minutos nos primeiros dias.</p>
+<h3 id="de-2-para-1-geralmente-entre-13-e-18-meses">De 2 para 1 (geralmente entre 13 e 18 meses)</h3>
+<p>Sinais: por 1 a 2 semanas ele recusa uma das sonecas ou a 2ª soneca atrapalha a noite. Como fazer:</p>
+<ol type="1">
+<li>Empurre a soneca da manhã 15 minutos a cada 2 ou 3 dias, até ela chegar perto do almoço (por volta de 12h).</li>
+<li>Antecipe o almoço para 11h30.</li>
+<li>Hora de dormir mais cedo por 1 a 2 semanas (até 18h30), porque o fim da tarde fica longo.</li>
+<li>Em dias muito cansativos, tudo bem voltar a 2 sonecas.</li>
+</ol>
+<p>Não tenha pressa: mudar cedo demais costuma piorar a noite.</p>
+<h2 id="sonecas-fora-de-casa-e-na-creche">2.6 Sonecas fora de casa e na creche</h2>
+<ul>
+<li><strong>Fora de casa</strong>: uma soneca no carrinho ou no carro de vez em quando não estraga nada. Procure fazer pelo menos uma soneca por dia no berço. Lembre: se dormiu no bebê-conforto, ao chegar, passe para o berço.</li>
+<li><strong>Creche ou babá</strong>: compartilhe o horário das sonecas e a frase de boa-noite. A creche segue o ritmo dela; o que você controla são os fins de semana e a noite. Se o bebê chegar em casa muito cansado, <strong>adiante a hora de dormir</strong>.</li>
+<li>Combine com a creche as regras de sono seguro (barriga para cima, berço vazio).</li>
+</ul>
+<h2 id="quando-a-soneca-vira-briga">2.7 Quando a soneca vira briga</h2>
+<p>Confira nesta ordem:</p>
+<ol type="1">
+<li><strong>Janela</strong>: ele estava cansado o suficiente? Ou cansado demais?</li>
+<li><strong>Ambiente</strong>: quarto escuro de verdade? Ruído branco ligado?</li>
+<li><strong>Fome</strong>: mamou ou comeu na janela anterior?</li>
+<li><strong>Doença ou dente</strong>: veja o Módulo 3.</li>
+<li><strong>Fase de transição</strong>: está na idade de cortar uma soneca?</li>
+</ol>
+<h2 id="resumo-do-módulo-1">Resumo do módulo</h2>
+<ul>
+<li>Janela de vigília certa vale mais do que horário de relógio.</li>
+<li>Mini rotina e o mesmo método da noite.</li>
+<li>Soneca curta: espere, tente emendar, encurte a próxima janela.</li>
+<li>Transição de sonecas devagar, com hora de dormir mais cedo.</li>
+</ul>
+</section>
+<div class="abertura">
+<img src="../imagens/05-regressoes.png" alt="">
+<div class="t">
+Módulo 3: Regressões
+</div>
+</div>
+<section id="módulo-3-regressões-e-imprevistos" class="capitulo">
+<h1>Módulo 3: Regressões e imprevistos</h1>
+<p>Mesmo com tudo ajustado, o sono vai sair do lugar algumas vezes. Isso não quer dizer que deu errado. Quer dizer que o bebê está crescendo. Este módulo mostra o que fazer em cada situação para voltar ao normal rápido.</p>
+<h2 id="a-regra-de-ouro">3.1 A regra de ouro</h2>
+<p><strong>Durante o imprevisto, acolha. Depois do imprevisto, volte ao plano.</strong> Dê o colo e o conforto que o bebê precisar enquanto ele estiver doente, com dor ou numa fase difícil. Quando passar, retome a rotina e o método de sempre já na primeira noite. Em 2 a 5 noites tudo costuma voltar.</p>
+<h2 id="saltos-de-desenvolvimento">3.2 Saltos de desenvolvimento</h2>
+<p>Rolar, sentar, engatinhar, ficar de pé, andar, falar as primeiras palavras. Cada conquista nova pode bagunçar o sono por alguns dias ou semanas.</p>
+<p><strong>O que fazer</strong></p>
+<ul>
+<li>Deixe ele treinar a habilidade bastante <strong>durante o dia</strong>.</li>
+<li><strong>Ficou de pé no berço e não sabe descer?</strong> Durante o dia, ensine a dobrar os joelhos e sentar, com brincadeira. À noite, deite-o de volta <strong>uma vez</strong> e use o seu método. Se você deitar 30 vezes, vira brincadeira.</li>
+<li>Rolou de bruços e não volta? Se ele já rola sozinho nos dois sentidos, pode deixar. Se ainda não, vire-o de volta e treine o rolar durante o dia.</li>
+<li>Mantenha a rotina e o horário de sempre.</li>
+</ul>
+<h2 id="dentes">3.3 Dentes</h2>
+<p>Os dentes podem incomodar alguns dias antes e durante o nascimento, mas raramente causam semanas de noites ruins.</p>
+<ul>
+<li>Ofereça mordedor gelado (da geladeira, não do congelador) durante o dia.</li>
+<li>Pergunte ao pediatra sobre o que pode ser dado para dor e em qual dose. <strong>Não dê remédio sem orientação médica.</strong></li>
+<li>Se o bebê tiver febre alta, recusar comida ou parecer muito incomodado, procure o pediatra: pode não ser só dente.</li>
+</ul>
+<h2 id="doença">3.4 Doença</h2>
+<ul>
+<li>Bebê doente precisa de <strong>conforto e atenção</strong>. Pause o método.</li>
+<li>Atenda sempre, ofereça líquidos e siga a orientação médica.</li>
+<li>Mantenha as regras de sono seguro: mesmo doente, <strong>barriga para cima e berço vazio</strong>. Não eleve o colchão com travesseiro.</li>
+<li>Volte ao plano quando ele estiver bem (sem febre, comendo e brincando normalmente). Espere algumas noites de ajuste.</li>
+</ul>
+<p>Reveja a página <strong>Quando procurar o pediatra ou o pronto-socorro</strong>.</p>
+<h2 id="ansiedade-de-separação-por-volta-de-8-a-18-meses">3.5 Ansiedade de separação (por volta de 8 a 18 meses)</h2>
+<p>O bebê passa a entender que você existe mesmo quando não está vendo, e quer você por perto o tempo todo.</p>
+<ul>
+<li>Brinque de “cadê… achou!” e de se esconder durante o dia.</li>
+<li>Ao sair, despeça-se sempre, com a mesma frase, e volte quando disse que voltaria.</li>
+<li>Na hora de dormir, se ele estiver muito ansioso, você pode <strong>voltar uma etapa</strong> do seu método (ex.: cadeira mais perto) por alguns dias e depois avançar de novo.</li>
+<li>Um objeto de apego (paninho de boca pequeno, sem fitas) só <strong>depois dos 12 meses</strong>, por causa do sono seguro.</li>
+</ul>
+<h2 id="viagens-e-fuso-horário">3.6 Viagens e fuso horário</h2>
+<ul>
+<li>Leve o que dá para levar da rotina: saco de dormir, ruído branco (pode ser um aplicativo), o mesmo livrinho.</li>
+<li>Escureça o quarto como der (fita adesiva e saco de lixo preto na janela funcionam).</li>
+<li>Berço portátil com colchão firme e próprio dele. Não improvise com travesseiros ou almofadas.</li>
+<li><strong>Fuso horário</strong>: viagens curtas (2 a 3 dias), mantenha o horário de casa. Viagens longas: ajuste já no primeiro dia ao horário do lugar, com bastante luz natural de manhã.</li>
+<li>Na volta para casa, retome a rotina na primeira noite.</li>
+</ul>
+<h2 id="mudança-de-casa-de-quarto-ou-chegada-de-irmão">3.7 Mudança de casa, de quarto ou chegada de irmão</h2>
+<ul>
+<li>Mude uma coisa por vez. Se for tirar o berço do quarto dos pais, não faça na mesma semana que entra na creche.</li>
+<li>Mantenha tudo que puder igual: rotina, frase, música, saco de dormir.</li>
+<li>Chegada de irmão: reserve um momento só dele na rotina da noite, mesmo que curtinho.</li>
+</ul>
+<h2 id="horário-de-verão-festas-e-noites-fora-da-rotina">3.8 Horário de verão, festas e noites fora da rotina</h2>
+<ul>
+<li>Uma noite diferente não estraga nada. No dia seguinte, volte à rotina.</li>
+<li>Se dormiu muito tarde, <strong>não deixe dormir até mais tarde de manhã</strong>. Mantenha a hora de acordar e faça uma hora de dormir mais cedo na noite seguinte.</li>
+</ul>
+<h2 id="checklist-o-sono-desandou">3.9 Checklist “o sono desandou”</h2>
+<p>Responda e marque:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Está doente, com febre, com dor ou com dente nascendo? → acolha e espere passar.</label></li>
+<li><label><input type="checkbox" />Aprendeu algo novo (sentar, ficar de pé, andar)? → treine de dia, mantenha o método à noite.</label></li>
+<li><label><input type="checkbox" />As janelas ainda servem para a idade dele? → reveja o Módulo 2.</label></li>
+<li><label><input type="checkbox" />Está na hora de cortar uma soneca? → reveja a transição.</label></li>
+<li><label><input type="checkbox" />A hora de dormir ficou tarde? → adiante 15 a 30 minutos.</label></li>
+<li><label><input type="checkbox" />Voltamos a fazer dormir no colo ou mamando? → retome o método.</label></li>
+<li><label><input type="checkbox" />Os dois adultos estão fazendo igual? → combinem de novo.</label></li>
+<li><label><input type="checkbox" />Nada disso e já faz mais de 2 semanas? → marque consulta com o pediatra.</label></li>
+</ul>
+<h2 id="resumo-do-módulo-2">Resumo do módulo</h2>
+<ul>
+<li>Imprevisto: acolha. Passou: volte ao plano na primeira noite.</li>
+<li>Habilidade nova se treina de dia.</li>
+<li>Dor, febre e remédios: sempre com o pediatra.</li>
+<li>Uma mudança por vez.</li>
+</ul>
+</section>
+<div class="abertura">
+<img src="../imagens/06-caderno.png" alt="">
+<div class="t">
+Caderno de exercícios
+</div>
+</div>
+<section id="caderno-de-exercícios" class="capitulo">
+<h1>Caderno de exercícios</h1>
+<p>Imprima estas páginas ou copie num caderno. Escrever ajuda a enxergar o padrão do bebê e mantém os adultos fazendo a mesma coisa.</p>
+<h2 id="exercício-1-diário-de-sono-de-3-dias-antes-de-mudar-qualquer-coisa">Exercício 1: Diário de sono de 3 dias (antes de mudar qualquer coisa)</h2>
+<p>Anote tudo por 3 dias, sem tentar mudar nada ainda.</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dia</th>
+<th>Acordou de manhã</th>
+<th>Soneca 1 (início / fim)</th>
+<th>Soneca 2</th>
+<th>Soneca 3</th>
+<th>Começou a rotina</th>
+<th>Dormiu</th>
+<th>Despertares (hora / o que fez / quanto tempo)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Depois dos 3 dias, responda:</strong></p>
+<ol type="1">
+<li>Qual o horário médio de acordar? ______</li>
+<li>Quanto tempo ele aguenta acordado antes de cada soneca? ______</li>
+<li>Como ele pega no sono hoje (peito, mamadeira, colo, balanço, chupeta, sozinho)? ______</li>
+<li>Quantas vezes acorda à noite, e em que horários? ______</li>
+<li>O que costuma fazer ele voltar a dormir? ______</li>
+</ol>
+<h2 id="exercício-2-nosso-objetivo">Exercício 2: Nosso objetivo</h2>
+<p>Escreva em uma frase o que vocês querem. Exemplos: “dormir no berço a noite toda, com 1 mamada às 3h”; “adormecer sozinho sem colo”.</p>
+<p>Nosso objetivo: _______________________________________________</p>
+<h2 id="exercício-3-plano-da-rotina-da-noite">Exercício 3: Plano da rotina da noite</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Passo</th>
+<th>O que fazemos</th>
+<th>Quem faz</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3 (mamada, luz acesa baixa)</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>6 (frase de boa-noite)</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Berço acordado</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Nossa frase de boa-noite: “_______________________________”</p>
+<h2 id="exercício-4-plano-da-noite">Exercício 4: Plano da noite</h2>
+<ul>
+<li>Hora de acordar fixa: ______</li>
+<li>Hora de dormir (aprox.): ______</li>
+<li>Método escolhido: ( ) A Cadeira que Recua ( ) B Visitas Curtas ( ) C Tira e Põe</li>
+<li>Mamadas da noite combinadas com o pediatra: ______ (horário / quantidade)</li>
+<li>Quem atende em cada noite: ______</li>
+<li>Antes de que horário tratamos como noite: ______</li>
+<li>Data de início: ______ Data de revisão (2 semanas depois): ______</li>
+</ul>
+<h2 id="exercício-5-plano-das-sonecas">Exercício 5: Plano das sonecas</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Soneca</th>
+<th>Janela antes (min)</th>
+<th>Horário previsto</th>
+<th>Onde dorme</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="checklist-do-quarto-e-do-sono-seguro">Checklist do quarto e do sono seguro</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Bebê sempre de barriga para cima</label></li>
+<li><label><input type="checkbox" />Colchão firme, plano, do tamanho do berço, só lençol de elástico</label></li>
+<li><label><input type="checkbox" />Berço vazio: sem travesseiro, protetor, cobertor, pelúcia ou posicionador</label></li>
+<li><label><input type="checkbox" />Berço no quarto dos pais (ideal até pelo menos 6 meses), sem cama compartilhada</label></li>
+<li><label><input type="checkbox" />Saco de dormir no tamanho certo; sem charutinho se já tenta rolar</label></li>
+<li><label><input type="checkbox" />Quarto fresco, sem gorro, sem excesso de roupa</label></li>
+<li><label><input type="checkbox" />Cortina escura / blackout</label></li>
+<li><label><input type="checkbox" />Ruído branco longe do berço</label></li>
+<li><label><input type="checkbox" />Fios, cordões de cortina e tomadas longe do alcance</label></li>
+<li><label><input type="checkbox" />Ninguém fuma em casa ou no carro</label></li>
+</ul>
+<h2 id="checklist-pronto-para-começar">Checklist “pronto para começar”</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Bebê saudável, sem febre</label></li>
+<li><label><input type="checkbox" />Sem vacina, viagem ou mudança nesta semana</label></li>
+<li><label><input type="checkbox" />Conversamos com o pediatra (principalmente sobre mamadas)</label></li>
+<li><label><input type="checkbox" />Os adultos combinaram o método e quem faz o quê</label></li>
+<li><label><input type="checkbox" />Diário de 3 dias feito</label></li>
+<li><label><input type="checkbox" />Temos 2 semanas sem grandes eventos pela frente</label></li>
+</ul>
+<h2 id="acompanhamento-de-14-noites">Acompanhamento de 14 noites</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Noite</th>
+<th>Hora que deitou</th>
+<th>Tempo até dormir</th>
+<th>Nº de despertares</th>
+<th>Mamadas</th>
+<th>Como foi (bem, mais ou menos, difícil)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Revisão do dia 14:</strong> o que melhorou? O que ainda incomoda? Precisa ajustar janela, hora de dormir ou método? Se nada mudou, marcar consulta com o pediatra.</p>
+<h2 id="página-de-anotações-para-a-consulta-com-o-pediatra">Página de anotações para a consulta com o pediatra</h2>
+<ul>
+<li>Idade e peso atual: ______</li>
+<li>Como o bebê dorme hoje: ______</li>
+<li>Mamadas da noite (quantas, horários): ______</li>
+<li>Ronca? Respira pela boca? Tem refluxo? ______</li>
+<li>O que já tentamos: ______</li>
+<li>Minhas perguntas: ______</li>
+</ul>
+</section>
+<div class="abertura">
+<img src="../imagens/07-bonus-2-a-4-anos.png" alt="">
+<div class="t">
+Bônus: Sono de 2 a 4 anos
+</div>
+</div>
+<section id="bônus-sono-de-2-a-4-anos" class="capitulo">
+<h1>Bônus: Sono de 2 a 4 anos</h1>
+<p>Entre 2 e 4 anos a criança fala, negocia, testa limites e tem uma imaginação enorme. O sono muda de novo: entram os pedidos de “só mais um”, os medos e a saída do berço. Este bônus mostra como manter as noites tranquilas nessa fase.</p>
+<h2 id="quanto-sono-é-esperado-1">1. Quanto sono é esperado</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Idade</th>
+<th>Sono total em 24 h (aprox.)</th>
+<th>Soneca</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 anos</td>
+<td>11 a 14 h</td>
+<td>1 (1h a 2h)</td>
+</tr>
+<tr class="even">
+<td>3 anos</td>
+<td>10 a 13 h</td>
+<td>0 a 1</td>
+</tr>
+<tr class="odd">
+<td>4 anos</td>
+<td>10 a 13 h</td>
+<td>geralmente nenhuma</td>
+</tr>
+</tbody>
+</table>
+<p>Use como referência, não como meta.</p>
+<h2 id="rotina-com-quadro-de-figuras">2. Rotina com quadro de figuras</h2>
+<p>Crianças dessa idade colaboram mais quando <strong>veem</strong> o que vem a seguir.</p>
+<ol type="1">
+<li>Monte um quadro com 5 ou 6 figuras: banho, pijama, escovar dentes, xixi, 2 livrinhos, abraço e luz apagada.</li>
+<li>Deixe a criança colar ou virar cada figura quando terminar o passo.</li>
+<li>Ofereça <strong>escolhas pequenas</strong> dentro da rotina: “Pijama azul ou verde?”, “Qual livro primeiro?”. Ela sente que decide, e a rotina continua a mesma.</li>
+<li>Avise antes: “Daqui a 5 minutos começa o banho”. Um timer de cozinha ajuda.</li>
+</ol>
+<h2 id="os-pedidos-de-só-mais-um-água-xixi-abraço-livro">3. Os pedidos de “só mais um” (água, xixi, abraço, livro)</h2>
+<p>Combine antes e mantenha o combinado:</p>
+<ul>
+<li><strong>Água e xixi entram na rotina</strong>, antes do livrinho.</li>
+<li><strong>Cartão do Pedido Extra</strong>: a criança recebe 1 cartão por noite. Ela pode trocar por um pedido depois de apagar a luz (um copo d’água, mais um abraço). Usou, acabou. Se ela guardar o cartão até de manhã, troca por um carimbo ou adesivo.</li>
+<li>Responda sempre com a mesma frase calma: “Já é hora de dormir. Te amo, até amanhã.”</li>
+</ul>
+<h2 id="saindo-da-cama-a-volta-silenciosa">4. Saindo da cama: a Volta Silenciosa</h2>
+<p>Quando a criança já dorme em cama e levanta várias vezes:</p>
+<ol type="1">
+<li>Leve de volta para a cama <strong>com calma, quase sem falar</strong>, toda vez. Na 1ª vez, a frase de boa-noite. Da 2ª em diante, só leve de volta, sem conversa.</li>
+<li>Sem bronca, sem brincadeira, sem colo longo. Você está mostrando que levantar não traz nada de interessante.</li>
+<li>Na 1ª noite podem ser muitas vezes. Costuma melhorar bastante em poucos dias.</li>
+<li>Elogie de manhã: “Você ficou na cama a noite toda, que orgulho!”</li>
+</ol>
+<p>Se ela tem muito medo de ficar sozinha, use a <strong>Cadeira que Recua</strong> do Módulo 1, adaptada para a cama.</p>
+<h2 id="acordar-cedo-o-relógio-de-acordar">5. Acordar cedo: o relógio de acordar</h2>
+<ul>
+<li>Use um relógio ou luminária que <strong>muda de cor no horário de levantar</strong> (ou um abajur ligado num timer de tomada).</li>
+<li>Explique: “Quando a luz ficar verde, pode sair da cama e vir me chamar”.</li>
+<li>Comece com um horário fácil de cumprir (ex.: 10 minutos antes do que ela já acorda) e vá atrasando 10 minutos a cada poucos dias até o horário desejado.</li>
+<li>Comemore quando ela esperar a luz.</li>
+</ul>
+<h2 id="do-berço-para-a-cama">6. Do berço para a cama</h2>
+<p><strong>Quando mudar</strong>: não há pressa. Muitas crianças ficam bem no berço até perto dos 3 anos. Mude antes se ela estiver <strong>escalando e caindo do berço</strong>, por segurança.</p>
+<p><strong>Como mudar</strong></p>
+<ul>
+<li>Escolha uma semana tranquila (sem irmão chegando, creche nova ou desfralde).</li>
+<li>Deixe a criança participar: escolher o lençol, ajudar a montar.</li>
+<li>Mantenha a mesma rotina, frase e posição no quarto.</li>
+<li>Combine as regras da cama nova antes da primeira noite (“A gente fica na cama até a luz ficar verde”).</li>
+</ul>
+<p><strong>Quarto seguro para a criança que anda à noite</strong></p>
+<ul>
+<li>Cama baixa ou com grade lateral.</li>
+<li>Móveis (estante, cômoda, TV) <strong>presos na parede</strong>.</li>
+<li>Tomadas protegidas, fios e cordões de cortina fora do alcance.</li>
+<li>Janela com tela ou trava.</li>
+<li>Portão na escada e, se preciso, na porta do quarto.</li>
+<li>Nada de remédios, pilhas, ímãs ou objetos pequenos ao alcance.</li>
+</ul>
+<h2 id="medos-pesadelos-e-terror-noturno">7. Medos, pesadelos e terror noturno</h2>
+<h3 id="medo-do-escuro-e-de-monstros">Medo do escuro e de “monstros”</h3>
+<ul>
+<li>Leve a sério sem alimentar o medo: “Eu entendo que você ficou com medo. Aqui é seguro, eu estou na casa.”</li>
+<li>Luz noturna fraca e alaranjada pode ajudar.</li>
+<li>Evite telas, desenhos assustadores e brincadeiras muito agitadas na hora antes de dormir.</li>
+</ul>
+<h3 id="pesadelo">Pesadelo</h3>
+<ul>
+<li>Acontece mais na segunda metade da noite. A criança acorda, lembra e quer colo.</li>
+<li>Acolha, acalme, fique um pouco e volte para a rotina de sempre.</li>
+<li>De dia, se ela quiser, converse ou desenhe o sonho e “mude o final”.</li>
+</ul>
+<h3 id="terror-noturno">Terror noturno</h3>
+<ul>
+<li>Costuma acontecer nas primeiras horas de sono. A criança grita, parece acordada, mas <strong>não está</strong> e no dia seguinte não lembra.</li>
+<li><strong>Não tente acordar.</strong> Fique perto, garanta que ela não se machuque e espere passar.</li>
+<li>Costuma aparecer mais quando ela está muito cansada: confira se a hora de dormir não está tarde.</li>
+<li>Se for muito frequente, durar muito, ou vier com movimentos estranhos, procure o pediatra.</li>
+</ul>
+<h2 id="o-fim-da-soneca">8. O fim da soneca</h2>
+<p>Entre 3 e 4 anos, muitas crianças param de dormir à tarde. Sinais: demora muito para dormir na soneca, e quando dorme, a noite fica tarde.</p>
+<ul>
+<li>Troque a soneca por um <strong>tempo calmo</strong> de 30 a 60 minutos no quarto: livros, quebra-cabeça, música baixa.</li>
+<li>Nas primeiras semanas sem soneca, <strong>adiante a hora de dormir</strong> em 30 a 60 minutos.</li>
+</ul>
+<h2 id="desfralde-noturno">9. Desfralde noturno</h2>
+<ul>
+<li>O controle do xixi à noite costuma vir <strong>depois</strong> do desfralde do dia e depende do amadurecimento do corpo, não de treino. Muitas crianças só ficam secas à noite depois dos 4 ou 5 anos.</li>
+<li>Sinal de que está pronta: acorda com a fralda seca por várias manhãs seguidas.</li>
+<li>Xixi antes de dormir na rotina, protetor de colchão impermeável e zero bronca por acidente.</li>
+<li>Se a criança voltar a fazer xixi na cama depois de meses seca, ou tiver dor para fazer xixi, fale com o pediatra.</li>
+</ul>
+<h2 id="quando-procurar-o-pediatra">10. Quando procurar o pediatra</h2>
+<ul>
+<li>Ronco alto quase todas as noites, pausas na respiração ou sono muito agitado.</li>
+<li>Sonolência forte durante o dia ou mudança grande de comportamento.</li>
+<li>Terror noturno ou sonambulismo muito frequentes.</li>
+<li>Medo intenso que atrapalha o dia a dia.</li>
+<li>Nenhuma melhora depois de algumas semanas de rotina consistente.</li>
+</ul>
+<h2 id="resumo-do-bônus">Resumo do bônus</h2>
+<ul>
+<li>Rotina com figuras e escolhas pequenas.</li>
+<li>Pedidos combinados antes (Cartão do Pedido Extra).</li>
+<li>Volta Silenciosa para quem levanta.</li>
+<li>Relógio de acordar para quem acorda cedo.</li>
+<li>Quarto seguro antes da cama nova.</li>
+</ul>
+</section>
+</body>
+</html>
