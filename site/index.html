@@ -131,27 +131,14 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 .barra .btn{flex:1;padding:14px 18px;font-size:16px;min-height:50px}
 @media(min-width:760px){.app{padding-top:20px}.capa{padding:40px 36px 32px}}
 
-/* ===== Depoimentos (carrossel WhatsApp) ===== */
+/* ===== Depoimentos (carrossel de prints) ===== */
 .depo{margin-top:26px}
 .depo h3{font-size:23px;margin-bottom:4px}
 .depo>.sub{color:var(--muted);font-size:15px;margin-bottom:14px}
 .depo-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .depo-track::-webkit-scrollbar{display:none}
-.chat{flex:0 0 86%;max-width:320px;scroll-snap-align:center;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(31,42,77,.12);border:1px solid #d6d0c8;background:#efeae2;display:flex;flex-direction:column}
-.chat-topo{display:none}
-.chat-topo .av{flex:0 0 38px;height:38px;border-radius:50%;overflow:hidden;background:#dfe5e7}
-.chat-topo .av img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(4px);transform:scale(1.25)}
-.chat-topo .who{flex:1;min-width:0}
-.chat-topo b{display:block;font-size:15px;font-weight:600;line-height:1.25}
-.chat-topo small{opacity:.85;font-size:11.5px}
-.chat-topo svg{width:22px;height:22px;fill:none;stroke:rgba(255,255,255,.85);stroke-width:1.8;flex:0 0 20px}
-.chat-corpo{flex:1;padding:12px 10px;display:flex;flex-direction:column;gap:7px;background-color:#efeae2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23e0d8cd' stroke-width='1.2' opacity='.55'%3E%3Ccircle cx='18' cy='14' r='3'/%3E%3Cpath d='M55 10q8 6 0 12'/%3E%3Ccircle cx='66' cy='42' r='3'/%3E%3Cpath d='M10 44q6 8 14 2'/%3E%3Cpath d='M40 60q7-5 14 0'/%3E%3Ccircle cx='30' cy='32' r='2'/%3E%3C/g%3E%3C/svg%3E")}
-.bolha{background:#fff;border-radius:8px;border-top-left-radius:2px;padding:6px 8px 7px;font-size:14px;line-height:1.4;color:#111b21;max-width:88%;box-shadow:0 1px .5px rgba(11,20,26,.13);align-self:flex-start;width:fit-content}
-.bolha .hora{float:right;margin:8px 0 -2px 10px;font-size:10.5px;color:#667781;white-space:nowrap}
-.bolha .hora .li{color:#667781}
-.ticks{color:#53bdeb;font-size:12px;letter-spacing:-2px;margin-left:1px}
-.bolha.eu{background:#d9fdd3;align-self:flex-end;border-radius:8px;border-top-right-radius:2px}
-.chat-dia{align-self:center;font-size:11.5px;color:#54656f;background:#fff;border-radius:8px;padding:4px 12px;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.print{flex:0 0 86%;max-width:340px;scroll-snap-align:center;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(31,42,77,.12);border:1px solid #d6d0c8;background:#fff}
+.print img{display:block;width:100%;height:auto}
 
 /* som */
 .som{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;transition:.2s}
@@ -395,51 +382,16 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 
   <div class="depo">
    <h3>Quem já usou, conta melhor</h3>
-   <p class="sub">Arraste para o lado e veja as conversas 💬</p>
+   <p class="sub">Arraste para o lado e veja os prints 💬</p>
    <div class="depo-track">
-
-    <div class="chat">
-     <div class="chat-corpo">
-      <div class="bolha">Gente, dia 5 do método e o Enzo dormiu das 20h às 6h15 🥹🥹 nunca na vida tinha dormido assim<span class="hora">22:47</span></div>
-      <div class="bolha eu">Que maravilha, Camila!! Tô chorando junto 😭❤️<span class="hora">22:52 <span class="ticks">✓✓</span></span></div>
-      <div class="bolha">A parte da soneca que mudou tudo, ele nunca dormia de dia e agora dorme 1h20 sem brigar<span class="hora">22:53</span></div>
-     </div>
-    </div>
-
-    <div class="chat">
-     <div class="chat-corpo">
-      <div class="bolha">Boa notícia: ontem foi a primeira noite em 8 meses que eu dormi a noite inteira 😴<span class="hora">09:12</span></div>
-      <div class="bolha eu">Aaah que emoção!! Como foi a rotina?<span class="hora">09:30 <span class="ticks">✓✓</span></span></div>
-      <div class="bolha">Segui a do módulo das noites, bem de boa, sem deixar ele chorando sozinho. Fiquei do lado o tempo todo e ele entendeu que era hora de dormir<span class="hora">09:41</span></div>
-      <div class="bolha">Meu marido não acreditou quando acordei sem olheira kkkk<span class="hora">09:42</span></div>
-     </div>
-    </div>
-
-    <div class="chat">
-     <div class="chat-corpo">
-      <div class="bolha">Oii! Comprei na quinta e já terminei de ler tudo<span class="hora">14:03</span></div>
-      <div class="bolha">A Alice tem 4 meses e começamos ontem. Ela acorda pra mamar ainda, claro, mas volta a dormir sozinha no berço, coisa que antes era guerra 😅<span class="hora">14:05</span></div>
-      <div class="bolha eu">Que começo incrível! 💜<span class="hora">14:20 <span class="ticks">✓✓</span></span></div>
-     </div>
-    </div>
-
-    <div class="chat">
-     <div class="chat-corpo">
-      <div class="bolha">Amiga… a regressão dos 8 meses tinha me destruído. Toda hora em pé no berço chorando<span class="hora">21:15</span></div>
-      <div class="bolha">Li o módulo de regressões ontem e apliquei exatamente como fala. Terceira noite e ela já dormiu a noite toda de novo 🙌<span class="hora">21:17</span></div>
-      <div class="bolha eu">Isso!! A regressão passa, o que faz diferença é saber o que fazer 🙏<span class="hora">21:31 <span class="ticks">✓✓</span></span></div>
-     </div>
-    </div>
-
-    <div class="chat">
-     <div class="chat-corpo">
-      <div class="bolha">Só passando pra contar: o meu era o que SÓ dormia no peito, soltava e acordava. Na terceira noite do plano ele dormiu sozinho no berço 😭<span class="hora">11:26</span></div>
-      <div class="bolha eu">Que vitória, Fernanda!! 👏👏<span class="hora">11:40 <span class="ticks">✓✓</span></span></div>
-      <div class="bolha">E o bônus dos 2 a 4 anos já me salvou com a minha mais velha também, que tá saindo do berço pra cama. Valeu cada centavo ❤️<span class="hora">11:41</span></div>
-     </div>
-    </div>
-
+    <div class="print"><img src="depo/print1.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
+    <div class="print"><img src="depo/print2.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
+    <div class="print"><img src="depo/print3.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
+    <div class="print"><img src="depo/print4.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
+    <div class="print"><img src="depo/print5.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
    </div>
+  </div>
+
   </div>
 
   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct" style="margin-top:22px">Quero meu plano por R$ 47</a>
