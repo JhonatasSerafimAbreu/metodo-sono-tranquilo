@@ -753,6 +753,9 @@ function video(){
  v.addEventListener('error',revela);
  v.addEventListener('play',()=>ev('VideoPlay'),{once:true});
  const p=v.play();if(p&&p.catch)p.catch(()=>{});
+ /* vídeo que não carrega (bloqueado, sem rede, erro no iPhone): mostra o resto mesmo assim */
+ try{fetch(v.currentSrc||v.src,{method:'HEAD',cache:'no-store'}).then(r=>{if(!r.ok)revela()}).catch(revela)}catch(e){revela()}
+ setTimeout(()=>{if(v.error||v.networkState===3)revela()},6000);
 }
 $('capa-ops').innerHTML=Q[0].o.map((o,i)=>'<button type="button" class="op" data-v="'+o.v+'">'+icone(o.i)+'<span>'+o.l+'</span><span class="chk">✓</span></button>').join('');
 $('capa-ops').onclick=e=>{const b=e.target.closest('.op');if(!b)return;R.idade=b.dataset.v;S.abre();S.ding();vibra(15);ev('QuizInicio');ev('QuizResposta',{pergunta:1});n=1;lado='dir';mostra()};
