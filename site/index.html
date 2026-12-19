@@ -161,6 +161,45 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 .seguro ul.check li{padding-left:26px;position:relative;margin:7px 0}
 .seguro ul.check li:before{content:"✓";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center}
 
+
+/* ===== Copy da /lp no resultado ===== */
+.txt-lp p{margin-top:12px}
+.txt-lp p:first-of-type{margin-top:0}
+.destaque{font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--azul);font-weight:700;margin:16px 0 6px;line-height:1.25}
+.caixa{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:4px}
+.caixa p{margin-top:12px;font-size:15.5px}
+.caixa p:first-child{margin-top:0}
+.ciclo{display:flex;align-items:flex-end;gap:4px;height:56px;margin:14px 0 6px}
+.ciclo i{flex:1;background:var(--lav);border-radius:6px 6px 0 0}
+.ciclo i.d{background:var(--cta)}
+.ciclo-leg{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.lead{background:var(--lav);color:var(--azul2);font-weight:700;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:15px}
+.dores{display:grid;gap:10px}
+.dores .d{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.dores .d.seu{border:2px solid var(--cta)}
+.dores .d .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#1f1a14;background:var(--cta);padding:3px 9px;border-radius:99px;margin-bottom:8px}
+.dores .d b{display:block;font-family:Fraunces,Georgia,serif;color:var(--azul);font-size:18.5px;line-height:1.25}
+.dores .d em{display:block;color:var(--cta2);font-style:normal;font-weight:800;font-size:14.5px;margin:3px 0 6px}
+.dores .d p{margin:0;color:var(--muted);font-size:15px}
+.cta-meio{margin-top:18px}
+#r-mods .mod ul{margin:6px 0 0 18px;color:var(--muted);font-size:14.5px}
+#r-mods .mod li{margin-top:3px}
+.metodos{display:grid;gap:8px;margin-top:8px}
+.metodos div{background:var(--creme);border-radius:12px;padding:10px 12px;font-size:14.5px;color:var(--muted)}
+.metodos b{display:inline !important}
+.comp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.comp th{background:var(--azul);color:#fff;text-align:left;padding:10px 9px;font-size:13px}
+.comp th:first-child{background:#5d6273}
+.comp td{padding:10px 9px;vertical-align:top;border-top:1px solid var(--line)}
+.comp td:first-child{color:var(--muted);width:46%}
+.comp td:last-child{color:var(--azul);font-weight:700;background:#f6f4fd}
+.oferta .lp-sub{color:rgba(255,255,255,.85);text-align:center;font-size:15px;margin:8px auto 4px;max-width:360px}
+.oferta .vale{color:rgba(255,255,255,.85);text-align:center;font-size:15px;margin:0 0 16px}
+.final{background:var(--azul);color:#fff;border-radius:24px;padding:26px 20px;margin-top:30px;text-align:center}
+.final h3{color:#fff;font-size:25px}
+.final p{opacity:.9;margin:12px 0 18px}
+.final .nota{color:#fff;opacity:.75;margin-bottom:0}
+
 /* ===== Depoimentos (carrossel de prints) ===== */
 .depo{margin-top:26px}
 .depo h3{font-size:23px;margin-bottom:4px}
@@ -300,8 +339,8 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
     <text x="98" y="30" fill="#fff5d6" font-family="Fraunces,Georgia,serif" font-size="15" font-weight="700">z</text>
     <text x="110" y="20" fill="#fff5d6" font-family="Fraunces,Georgia,serif" font-size="11" font-weight="700" opacity=".8">z</text>
    </svg></div>
-   <h1>Seu bebê acorda <em>várias vezes</em> à noite?</h1>
-   <p>Responda 8 perguntas e receba o plano para a idade dele.</p>
+   <h1>Depois de virar mãe, <em>você virou um zumbi?</em></h1>
+   <p>O problema não é você. Ninguém te ensinou como o sono do seu bebê funciona, até agora. Responda 8 perguntas e veja o plano para a idade dele.</p>
    <p class="capa-q" id="capa-q">Quantos meses tem seu bebê?</p>
    <div class="capa-ops" id="capa-ops"></div>
    <ul class="estrelas"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 minuto</li><li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Sem cadastro</li><li><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M5 21a7 7 0 0 1 14 0"/><path d="M10 9h.01M14 9h.01"/></svg>De 5 meses a 4 anos</li></ul>
@@ -335,7 +374,6 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 
  <!-- Resultado + oferta -->
  <section class="tela" id="t-res">
-   <div class="trust-bar rev" style="--d:0ms"><i>✦</i> +2.500 famílias já criaram a rotina <i>✦</i> Guia em PDF <i>✦</i> Garantia de 7 dias</div>
   <div class="res-topo cab rev" style="--d:0ms">
    <span class="selo">Seu plano está pronto</span>
    <p class="idade-l" id="r-idade"></p>
@@ -353,24 +391,76 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
    <div class="perfil" id="r-perfil"></div>
   </div>
 
-  <div class="bloco rev" style="--d:250ms">
-   <h3>O que você vai fazer, passo a passo</h3>
-   <div id="r-mods"></div>
+  <div class="bloco txt-lp rev" style="--d:150ms">
+   <h3>O que ninguém fala em voz alta</h3>
+   <p class="destaque" style="margin-top:0">Você virou um zumbi.</p>
+   <p>Esquece o que ia fazer no meio da frase. Perde a paciência com quem mais ama, e depois chora de culpa. Às vezes pensa "onde é que eu fui me meter", e se sente a pior mãe do mundo por pensar isso.</p>
+   <p>Seu casamento virou um revezamento de gente exausta. Faz quanto tempo que vocês não têm uma noite a sós?</p>
+   <p>E a volta ao trabalho está chegando. Você vai sentar numa reunião depois de dormir em pedaços de 40 minutos, e não faz ideia de como vai dar conta.</p>
+   <p><b>Isso não é "fase". Isso é você se apagando aos poucos.</b></p>
   </div>
 
-  <div class="bloco rev" style="--d:400ms">
-   <h3>Como funciona: 3 passos simples</h3>
-   <div class="passos">
-    <div class="p"><span class="num">1</span><div><b>Reserve o seu guia</b><p>Pagamento seguro no Pix ou no cartão, em menos de 2 minutos.</p></div></div>
-    <div class="p"><span class="num">2</span><div><b>Receba o PDF no seu e-mail</b><p>Acesso imediato para ler no celular quando quiser.</p></div></div>
-    <div class="p"><span class="num">3</span><div><b>Aplique a rotina da idade hoje mesmo</b><p>Siga o passo a passo do seu módulo e ajuste com calma, no seu ritmo.</p></div></div>
+  <div class="bloco txt-lp">
+   <h3>Você já tentou de tudo. É exatamente esse o problema</h3>
+   <p>Rotina do sono. Luz baixa. Música relaxante. Ruído branco. Banho morno. Dicas de vídeo. A sua mãe, a sogra, a vizinha. Talvez até um curso, que no fim era tudo o que você já tinha visto de graça.</p>
+   <p class="destaque">Na teoria tudo funciona. Na prática, nada funciona.</p>
+   <p>Sabe por quê? Porque dica solta não muda hábito. Você testa uma coisa por duas noites, não vê diferença, troca por outra. O bebê nunca sabe o que esperar. E você volta ao colo e ao peito, porque é o único jeito de ele dormir agora.</p>
+   <p>E quando alguém diz "relaxa, vai passar", dá vontade de gritar. Tem bebê de 1 ano e meio, 2 anos, que nunca dormiu a noite toda. <b>Você não precisa de mais uma dica. Precisa de um plano.</b></p>
+  </div>
+
+  <div class="bloco">
+   <h3>Por que ele acorda (e por que o colo não resolve)</h3>
+   <div class="caixa">
+    <p class="lead" id="r-por" hidden></p>
+    <p>O sono do bebê vem em ciclos. No fim de cada ciclo, todo bebê desperta um pouquinho. Isso é normal.</p>
+    <div class="ciclo" aria-hidden="true"><i style="height:30%"></i><i style="height:60%"></i><i style="height:90%"></i><i style="height:60%"></i><i class="d" style="height:18%"></i><i style="height:35%"></i><i style="height:65%"></i><i style="height:95%"></i><i style="height:60%"></i><i class="d" style="height:18%"></i><i style="height:40%"></i><i style="height:70%"></i></div>
+    <div class="ciclo-leg"><span>Dormindo</span><span>Despertar entre ciclos</span></div>
+    <p>O problema é como ele pegou no sono. Se dormiu mamando ou no colo, acorda no berço e estranha: "cadê o peito? cadê o colo?". E chama você para recomeçar. Ciclo após ciclo. Noite após noite.</p>
+    <p>Você não está fazendo nada de errado por amor. Mas, sem saber, cada vez que o peito ou o colo é o único jeito de ele apagar, ele aprende que só dá para dormir assim.</p>
+    <p><b>Não é fome toda vez. Não é birra. É uma associação. E associação se muda, com um plano.</b></p>
    </div>
   </div>
 
+  <div class="bloco">
+   <h3>As 5 dores, e o que o guia faz com cada uma</h3>
+   <div class="dores" id="r-dores"></div>
+   <div class="cta-meio"><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero minhas noites de volta</a></div>
+  </div>
+
+  <div class="bloco">
+   <h3>O que você recebe</h3>
+   <div id="r-mods"></div>
+  </div>
+
+  <div class="bloco">
+   <h3>Por que não um PDF de dicas mais barato</h3>
+   <table class="comp">
+    <thead><tr><th>O que você encontra por aí</th><th>O Método Sono Tranquilo</th></tr></thead>
+    <tbody>
+     <tr><td>Dicas soltas que você testa por 2 noites</td><td>Um plano com ordem: rotina, ambiente, método e madrugada</td></tr>
+     <tr><td>Um jeito só, "serve para todo bebê"</td><td>3 métodos para você escolher o que combina com a sua casa</td></tr>
+     <tr><td>Material que para nos 12 meses</td><td>De 5 a 24 meses, com bônus de 2 a 4 anos</td></tr>
+     <tr><td>Some quando o bebê regride</td><td>Um módulo inteiro de regressões, dentes, doença e saltos</td></tr>
+     <tr><td>Horas de videoaula e lives</td><td>Um PDF que você lê numa tarde e aplica hoje à noite</td></tr>
+     <tr><td>Só teoria</td><td>Caderno de exercícios para você sair com o seu plano escrito</td></tr>
+     <tr><td>A mãe resolve sozinha</td><td>Os adultos da casa combinam quem atende em cada noite</td></tr>
+    </tbody>
+   </table>
+   <p style="margin-top:12px"><b>Um PDF barato que não funciona sai caro:</b> custa mais um mês de noites em claro.</p>
+  </div>
+
+  <div class="bloco txt-lp">
+   <h3>O custo de não fazer nada</h3>
+   <p>Faça a conta. Se ele acorda 5 vezes por noite, são mais de <b>1.800 vezes</b> que você levanta num ano.</p>
+   <p>Mais um ano de paciência no fim. Mais um ano de casamento no automático. Mais um ano indo trabalhar no limite.</p>
+   <p>O sono dele não vai se arrumar sozinho só porque o calendário virou. Alguém precisa mudar o que acontece na hora de dormir. E esse alguém é você, hoje à noite.</p>
+   <div class="cta-meio"><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero começar hoje à noite</a></div>
+  </div>
+
   <div class="oferta rev" id="oferta" style="--d:500ms">
-   <div class="pop">Oferta de lançamento · por tempo limitado</div>
+   <div class="pop">Oferta de lançamento</div>
    <h3>Método Sono Tranquilo</h3>
-    <p class="oferta-sub">O plano completo para noites consolidadas e sonecas previsíveis, ajustado para a idade do seu bebê.</p>
+   <p class="lp-sub">Um guia prático em PDF, lido em uma tarde, para você aplicar a rotina já na próxima noite e ter de volta as suas madrugadas.</p>
    <div class="mock" aria-label="Guia em PDF: capa no celular e página da rotina da noite">
     <div class="mock-in">
      <div class="folha"><small>Módulo 1 · Noites</small><b>Rotina da noite</b><ul><li><span>19h00</span>Banho morno</li><li><span>19h20</span>Pijama e luz baixa</li><li><span>19h30</span>Mamada</li><li><span>19h45</span>Música e berço</li></ul></div>
@@ -378,28 +468,19 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
     </div>
    </div>
    <div class="mock etq" style="margin-top:0"><span>Guia em PDF</span></div>
-   <ul class="tabela">
-    <li><span><b>Guia completo</b> — módulos de Noites, Sonecas e Regressões + caderno de exercícios</span><span class="risc">R$ 147</span></li>
-    <li><span><b>Bônus:</b> Sono de 2 a 4 anos</span><span><span class="chip">Grátis hoje</span> <span class="risc">R$ 67</span></span></li>
-    <li><span><b>Modelos prontos:</b> rotinas, checklists e diário de 14 noites</span><span class="risc">R$ 29</span></li>
-    <li><span>Acesso pelo celular ou computador, para sempre</span><span class="risc">R$ 29</span></li>
-    <li class="tot"><span>Valor total</span><span><s>R$ 272</s> <b>R$ 47</b></span></li>
+   <div class="valor" id="valor"><s>De R$ 197</s><strong id="preco-n">R$ 197</strong><span>pagamento único no Pix ou no cartão</span><br><span class="eco">Você economiza R$ 150</span></div>
+   <ul class="inclui">
+    <li>Guia Método Sono Tranquilo: Comece aqui, 3 módulos e caderno de exercícios</li>
+    <li><b>Bônus:</b> Sono de 2 a 4 anos</li>
+    <li>Acesso imediato no seu e-mail, para ler no celular ainda hoje</li>
    </ul>
-   <p class="urgente">Oferta de lançamento · por tempo limitado</p>
-   <div class="valor" id="valor"><s>De R$ 272</s><strong id="preco-n">R$ 272</strong><span>pagamento único no Pix ou no cartão, à vista ou parcelado</span><br><span class="eco">Você economiza R$ 225</span></div>
-   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano com garantia de 7 dias</a>
+   <p class="vale">R$47 é menos do que uma pizza de sexta. Menos do que você já gastou em coisa que não funcionou.</p>
+   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Sim, quero minhas noites de volta por R$47</a>
   </div>
 
-   <div class="garantia-box">
-    <div class="sel">7<small>DIAS</small></div>
-    <div><b>Garantia incondicional de 7 dias.</b><p>Leia o guia, aplique a rotina. Se achar que não é para você, peça o reembolso dentro de 7 dias e devolvemos 100% do valor. Sem perguntas, sem burocracia.</p></div>
-   </div>
-
-  <div class="bloco">
-   <h3>Um método que respeita o seu bebê</h3>
-   <div class="mod"><div class="n">♡</div><div><b>Com vínculo</b><p>Você continua presente e acolhendo em cada etapa.</p></div></div>
-   <div class="mod"><div class="n">⇄</div><div><b>Flexível</b><p>Mais gradual ou mais direto: você escolhe o ritmo e pode ajustar quando quiser.</p></div></div>
-   <div class="mod"><div class="n">✓</div><div><b>Fácil de seguir</b><p>Leitura rápida e um PDF com rotinas prontas para adaptar.</p></div></div>
+  <div class="garantia-box">
+   <div class="sel">7<small>DIAS</small></div>
+   <div><b>Garantia: o risco é todo nosso</b><p>Você tem 7 dias. Compre, leia, comece a aplicar. Se achar que não é para você, por qualquer motivo, pede o reembolso e recebe 100% do valor de volta.</p><p>O único jeito de perder é não tentar, e continuar acordando de hora em hora.</p></div>
   </div>
 
   <div class="bloco">
@@ -417,30 +498,26 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 
   <div class="bloco">
    <h3>Perguntas frequentes</h3>
-   <details><summary>Meu bebê vai chorar?</summary><p>Um pouco de choro pode acontecer, porque toda mudança é novidade para o bebê. A ideia é ter menos lágrimas para todo mundo, com você presente. Você escolhe o ritmo e pode ir mais devagar quando quiser.</p></details>
-   <details><summary>Em quanto tempo vejo resultado?</summary><p>Depende de cada bebê, da idade e da rotina da casa. O método não promete horas de sono: ele dá um plano claro para você criar uma rotina e ajustar com calma.</p></details>
-   <details><summary>Serve para o meu caso?</summary><p>O método foi feito para se adaptar à sua família. Serve para você se:</p><ul class="check"><li>Seu bebê mama no peito ou na mamadeira</li><li>Você tem gêmeos ou um bebê só</li><li>Ele vai para a creche ou fica com você o dia todo</li><li>Vocês dividem o quarto ou ele tem quarto próprio</li><li>Ele usa chupeta (ou nunca usou)</li><li>Você já tentou outros métodos sem sucesso</li><li>Você quer um caminho mais gradual ou mais direto</li></ul></details>
-   <details><summary>Como recebo o acesso?</summary><p>Logo após a compra, você recebe por e-mail o acesso ao guia em PDF. Leia quando e quantas vezes quiser.</p></details>
-   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro desse prazo e devolvemos 100% do valor.</p></details>
+   <details><summary>Meu bebê vai chorar? Vou ter que deixar ele chorando sozinho?</summary><p>Você escolhe o caminho, e nenhum deles é deixar chorar sozinho até dormir. Na Cadeira que Recua você fica no quarto com ele o tempo todo. Mudar um hábito pode trazer algum protesto nas primeiras noites, e o guia mostra o que esperar e como acolher.</p></details>
+   <details><summary>Meu filho tem mais de 1 ano. Serve?</summary><p>Sim. É exatamente a faixa do guia: até 24 meses, com rotina própria para 13 a 24 meses. E o bônus cobre de 2 a 4 anos.</p></details>
+   <details><summary>Já comprei outro curso e não funcionou. Por que esse seria diferente?</summary><p>Porque você não recebe um jeito só. Tem sono esperado e rotina por idade, 3 caminhos para escolher, um módulo inteiro para quando o plano trava, o caderno para montar o seu plano e 7 dias de garantia.</p></details>
+   <details><summary>O pai pode aplicar?</summary><p>Pode e deve. O guia começa pelos combinados da casa: quem atende em cada noite e como os dois seguem o mesmo plano.</p></details>
+   <details><summary>É desmame?</summary><p>Não. Ele continua mamando. Só não vai mais precisar do peito para adormecer, porque a mamada vem no começo da rotina.</p></details>
+   <details><summary>Em quanto tempo funciona?</summary><p>Cada bebê tem o seu ritmo, e ninguém sério pode te prometer prazo. O guia pede duas semanas de consistência no plano escolhido.</p></details>
+   <details><summary>É vídeo?</summary><p>Não. É um guia em PDF, para ler no celular numa tarde e aplicar na mesma noite.</p></details>
+   <details><summary>Como eu recebo?</summary><p>Logo depois da compra, o acesso chega no seu e-mail.</p></details>
+   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia e recebe todo o valor de volta.</p></details>
+   <details><summary>O guia substitui acompanhamento de saúde?</summary><p>Não. Ele trata de rotina e hábitos de sono. Se o seu bebê tiver qualquer sinal de problema de saúde, procure atendimento.</p></details>
    <details><summary>Ainda tenho dúvidas</summary><p>Fale com o suporte pelo e-mail <a href="mailto:suporte@metodosonotranquilo.online">suporte@metodosonotranquilo.online</a>.</p></details>
   </div>
 
-  <div class="depo">
-   <h3>Quem já usou, conta melhor</h3>
-    <p class="stars">⭐⭐⭐⭐⭐ <b>4,8/5</b> — mães que já aplicaram o método</p>
-   <p class="sub">Arraste para o lado e veja os prints 💬</p>
-   <div class="depo-track">
-    <div class="print"><img src="depo/print1.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
-    <div class="print"><img src="depo/print2.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
-    <div class="print"><img src="depo/print3.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
-    <div class="print"><img src="depo/print4.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
-    <div class="print"><img src="depo/print5.jpg" alt="Print de conversa de cliente sobre o método" loading="lazy"></div>
-   </div>
+  <div class="final">
+   <h3>Hoje à noite, ele vai acordar de novo.</h3>
+   <p>Isso você já sabe. O que você não sabe ainda é se vai ser mais uma madrugada no escuro, adivinhando, ou a primeira noite em que você tem um plano na mão.</p>
+   <p><b>Você já tentou de tudo. Falta tentar do jeito certo.</b></p>
+   <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero o Método Sono Tranquilo por R$47</a>
+   <p class="nota">Pagamento único. Acesso imediato. Garantia de 7 dias.</p>
   </div>
-
-
-  <a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct" style="margin-top:22px">Quero o plano com garantia de 7 dias</a>
-  <p class="nota">🔒 Compra segura · Pix ou cartão · Acesso imediato</p>
 
   <div class="rodape">
    Conteúdo educativo. Resultados variam de bebê para bebê.<br>
@@ -452,7 +529,7 @@ details p{margin-top:10px;color:var(--muted);font-size:15px}
 </div>
 
 <div class="barra" id="barra-fixa">
- <div class="in"><div class="p"><s>R$ 272</s><b>R$ 47</b></div><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano</a></div>
+ <div class="in"><div class="p"><s>R$ 197</s><b>R$ 47</b></div><a class="btn cta" href="https://checkout.wiven.com.br/checkout/cmxqsnoxn6q7q01pyix2f8zcr?offer=NRAET9A&amp;code=direct">Quero meu plano</a></div>
 </div>
 
 <script>
@@ -492,7 +569,7 @@ const Q=[
 ];
 const AV={
  'adormece:cama':'As orientações de sono seguro indicam que o bebê durma no berço dele, no quarto dos pais nos primeiros meses. O guia mostra como fazer essa mudança com calma.',
- 'cansaco:exaustos':'Cansaço demais pesa. Se puder, peça ajuda a alguém de confiança para revezar as noites.'
+ 'cansaco:exaustos':'Você virou um zumbi, e isso não é "fase". O plano começa pela sua noite: os adultos da casa combinam quem atende o bebê em cada noite. Se puder, já peça ajuda a alguém de confiança para revezar.'
 };
 const R={};let n=-1;
 const $=i=>document.getElementById(i);
@@ -534,15 +611,19 @@ botaoSom.onclick=()=>{S.abre();S.troca();pintaSom();botaoSom.classList.remove('b
 const REA={
  'idade:0-4':'Nessa fase, o foco é sono seguro e conhecer os sinais de sono.',
  'idade:5-12':'Ótima fase para começar uma rotina.',
- 'idade:1-2':'Rotina previsível ajuda muito nessa idade.',
+ 'idade:1-2':'Este guia vai até 24 meses, com rotina própria para 13 a 24 meses.',
  'idade:2-4':'Tem um bônus feito só para essa fase.',
+ 'adormece:mama':'Ele pode continuar mamando. Só não vai precisar do peito para adormecer.',
+ 'adormece:colo':'Apaga no colo e acorda no berço? O guia traz 3 caminhos para ele adormecer no próprio berço.',
+ 'adormece:varia':'Cada dia de um jeito, o bebê nunca sabe o que esperar. O plano dá uma ordem.',
  'acorda:2-3':'Anotado. Isso entra no seu plano da noite.',
- 'acorda:4+':'Muitos pais passam por isso. As noites vão ser o seu ponto de partida.',
+ 'acorda:4+':'5 vezes por noite são mais de 1.800 vezes que você levanta num ano. As noites vão ser o seu ponto de partida.',
  'acorda:?':'Anotado. Vamos começar pelas noites.',
- 'soneca:curtas':'Sonecas curtas são muito comuns. O módulo de sonecas fala disso.',
+ 'soneca:curtas':'A soneca que "dura 5 minutos e já acorda" tem parte própria no guia.',
  'soneca:colo':'Anotado. O módulo de sonecas mostra como fazer essa mudança.',
- 'desafio:regressao':'O módulo 3 fala exatamente dessas fases.',
- 'cansaco:muito':'O plano vai começar pelo passo mais simples.',
+ 'desafio:regressao':'Um módulo inteiro para quando ele dormia bem e de repente piorou.',
+ 'cansaco:cansados':'A noite é sua também. O plano começa por ela.',
+ 'cansaco:muito':'Isso não é "fase". O plano começa pela sua noite: quem atende o bebê em cada noite.',
  'ritmo:gradual':'Seu plano vai pelo caminho gradual.',
  'ritmo:rapido':'Seu plano vai pelo caminho mais direto.'
 };
@@ -608,7 +689,7 @@ function preco(){
  const v=$('valor'),pn=$('preco-n');let feito=false;
  const roda=()=>{if(feito)return;feito=true;v.classList.add('vista');
   if(calmo){pn.textContent='R$ 47';return}
-  const t0=performance.now();(function c(t){const p=Math.min(1,(t-t0)/1100),x=Math.round(272-225*(1-Math.pow(1-p,3)));pn.textContent='R$ '+x;if(p<1)requestAnimationFrame(c);else{pn.textContent='R$ 47';vibra(12);S.moeda()}})(t0)};
+  const t0=performance.now();(function c(t){const p=Math.min(1,(t-t0)/1100),x=Math.round(197-150*(1-Math.pow(1-p,3)));pn.textContent='R$ '+x;if(p<1)requestAnimationFrame(c);else{pn.textContent='R$ 47';vibra(12);S.moeda()}})(t0)};
  if('IntersectionObserver' in window){const ob=new IntersectionObserver(es=>{if(es[0].isIntersecting){roda();ob.disconnect()}},{threshold:.5});ob.observe(v)}else roda();
  setTimeout(()=>{if(!feito)pn.textContent='R$ 47'},15000);
 }
@@ -619,21 +700,36 @@ function resultado(){
  $('r-tit').innerHTML='Seu plano é o <em>'+{'0-4':'Primeiros Passos','5-12':'Noites Organizadas','1-2':'Rotina Firme','2-4':'Criança Tranquila'}[idade]+'</em>';
  $('r-txt').textContent={
   '0-4':'O plano completo começa aos 5 meses. Até lá, o foco é sono seguro e conhecer os sinais de sono do seu bebê. Com o guia em mãos, você chega aos 5 meses já sabendo o que fazer.',
-  '5-12':'Essa é uma ótima fase para começar. Pelo que você contou, o primeiro passo é organizar a hora de dormir e as noites, e depois ajustar as sonecas.',
-  '1-2':'Nessa idade, uma rotina previsível faz muita diferença. Pelo que você contou, o plano começa pela hora de dormir e segue para as sonecas e as fases de mudança.',
-  '2-4':'Seu foco é o bônus para 2 a 4 anos, com a rotina da hora de dormir e a troca do berço para a cama. Os módulos principais ajudam a entender a base.'}[idade];
+  '5-12':'Pelo que você contou, o primeiro passo é a hora de dormir e as noites. Depois vêm as sonecas. Você não precisa de mais uma dica. Precisa de um plano, e dá para começar hoje à noite.',
+  '1-2':'Se ele tem 1 ano ou 2 e ainda não dorme a noite toda, este guia fala com o seu caso: rotina e horários prontos para 13 a 24 meses. Pelo que você contou, o plano começa pela hora de dormir e segue para as sonecas.',
+  '2-4':'Seu foco é o bônus Sono de 2 a 4 anos: a rotina da hora de dormir e a troca do berço para a cama, sem a hora de dormir virar uma guerra. Os módulos principais explicam a base.'}[idade];
+ const por={mama:'Você contou que ele pega no sono mamando. Veja por que isso faz ele chamar você de novo.',colo:'Você contou que ele pega no sono no colo. Veja por que ele acorda quando vai para o berço.',cama:'Você contou que ele pega no sono na cama de vocês. Veja por que o jeito de adormecer pesa tanto.',varia:'Você contou que cada dia é de um jeito. Veja por que o bebê precisa saber o que esperar.'}[R.adormece];
+ if(por){$('r-por').textContent=por;$('r-por').hidden=false}
+ const D=[
+  {k:['cansaco:muito','cansaco:exaustos','cansaco:cansados'],b:'"Virei um zumbi"',e:'A noite é sua também.',p:'Todo mundo fala do sono do bebê. O Método Sono Tranquilo começa pela sua noite. Logo no Comece aqui, os adultos da casa combinam o plano e decidem quem atende o bebê em cada noite. A madrugada deixa de ser sempre sua, inclusive quando a volta ao trabalho chegar.'},
+  {k:['acorda:2-3','acorda:4+','acorda:?','desafio:despertar'],b:'"Acorda de hora em hora"',e:'E ele já passou dos 6 meses.',p:'A maioria dos materiais de sono para nos 12 meses. Este foi feito para quem está nessa fase agora: de 5 a 24 meses, com rotina e horários prontos para 13 a 24 meses. Se o seu filho tem 1 ano ou 2 e nunca dormiu a noite toda, este guia fala com o seu caso.'},
+  {k:['adormece:colo','soneca:colo','desafio:adormecer'],b:'"Só dorme no colo"',e:'A cena do berço.',p:'Ele apaga no colo, você coloca no berço, ele acorda. O guia traz três caminhos para ele aprender a adormecer no próprio berço: Cadeira que Recua, Visitas Curtas e Tira e Põe. Na Cadeira que Recua, você fica no quarto o tempo todo e vai se afastando aos poucos.'},
+  {k:['desafio:regressao'],b:'"Já tentei de tudo"',e:'Inclusive comprar curso.',p:'Se você já comprou curso e não deu certo, ou ele dormia bem e de repente piorou, este guia tem o que os outros não têm: o que fazer quando o plano trava. Um módulo inteiro de regressões e imprevistos (saltos, dentes, doença, ansiedade de separação), os erros que fazem tudo voltar à estaca zero e um caderno de exercícios para você enxergar o padrão do seu bebê antes de mudar qualquer coisa.'},
+  {k:['adormece:mama'],b:'"Só dorme mamando"',e:'Sem precisar desmamar.',p:'Ele pode continuar mamando. O que muda é que ele não vai mais precisar do peito para adormecer. A mamada passa para o começo da rotina da noite, e o sono vem depois.'}
+ ].map(d=>({...d,seu:d.k.some(k=>R[k.split(':')[0]]===k.split(':')[1])}));
+ D.sort((a,b)=>b.seu-a.seu);
+ $('r-dores').innerHTML=D.map(d=>'<div class="d'+(d.seu?' seu':'')+'">'+(d.seu?'<span class="tag">Seu caso</span>':'')+'<b>'+d.b+'</b><em>'+d.e+'</em><p>'+d.p+'</p></div>').join('');
  const rot={mama:'Dorme mamando',colo:'Dorme no colo',cama:'Dorme na cama dos pais',berco:'Dorme sozinho no berço',varia:'Cada dia de um jeito'};
  const acd={'0-1':'Nenhuma ou 1 vez','2-3':'2 a 3 vezes','4+':'4 ou mais','?':'Muitas vezes'};
  const rit={gradual:'Gradual',rapido:'Mais direto',nsei:'A definir'};
  $('r-perfil').innerHTML=[['Idade',nome],['Hoje',rot[R.adormece]],['Acorda à noite',acd[R.acorda]],['Seu ritmo',rit[R.ritmo]]].map(p=>'<div><small>'+p[0]+'</small><b>'+p[1]+'</b></div>').join('');
  const noite=['2-3','4+','?'].includes(R.acorda)||R.desafio==='despertar'||R.desafio==='adormecer';
+ const ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+ const met=R.ritmo==='gradual'?' Pelo seu ritmo, comece pela Cadeira que Recua.':R.ritmo==='rapido'?' Pelo seu ritmo, veja Visitas Curtas e Tira e Põe.':'';
  const mods=[
-  {n:1,b:'Noites',p:'Hora de dormir, o que fazer quando ele acorda à noite e como lidar com as mamadas da madrugada, com calma.'+(R.ritmo==='gradual'?' Você vai seguir o caminho gradual.':R.ritmo==='rapido'?' Você vai seguir o caminho mais direto.':''),pra:noite?'Prioridade para vocês':''},
-  {n:2,b:'Sonecas',p:'Tabela de sonecas por idade, soneca no berço ou no colo e quando diminuir o número de sonecas, até os 2 anos.',pra:(R.soneca!=='ok'||R.desafio==='soneca')?'Importante para vocês':''},
-  {n:3,b:'Regressões e fases difíceis',p:'Nascimento dos dentes, angústia de separação, saltos de desenvolvimento, viagens e quando ele fica doentinho.',pra:R.desafio==='regressao'?'Prioridade para vocês':''},
-  {n:'+',b:'Bônus: 2 a 4 anos',p:'Troca do berço para a cama, rotina da noite e quando parar a soneca.',pra:idade==='2-4'?'Seu foco principal':'',bonus:1}
+  {n:'★',b:'Comece aqui',c:ul(['Sono seguro e os combinados da casa: quem atende em cada noite e como vocês dois seguem o mesmo plano, sem um desfazer o que o outro fez.']),pra:['muito','exaustos'].includes(R.cansaco)?'Importante para vocês':''},
+  {n:1,b:'Módulo 1: Noites',c:ul(['Por que ele acorda: os ciclos do sono e a associação com o peito e o colo.','Quanto de sono é esperado para cada idade.','Hora fixa de acordar e uma rotina da noite de 20 a 30 minutos, com a mamada no começo, para separar mamar de dormir.','Quarto escuro, ruído branco e o que fazer com as mamadas da madrugada.','O que esperar das primeiras noites, o que fazer quando ele acorda cedo demais e os erros que fazem tudo voltar à estaca zero.'])+'<p style="margin-top:8px">3 métodos para você escolher o que combina com a sua família:'+met+'</p><div class="metodos"><div><b>A Cadeira que Recua:</b> você fica no quarto e vai se afastando aos poucos, ao longo de 12 noites.</div><div><b>Visitas Curtas:</b> você entra para acalmar, com intervalos que aumentam devagar.</div><div><b>Tira e Põe:</b> a partir de 8 meses, colo só até ele acalmar, e de volta ao berço.</div></div>',pra:noite?'Prioridade para vocês':''},
+  {n:2,b:'Módulo 2: Sonecas',c:ul(['Janelas de vigília por idade, para ele não chegar exausto na hora de dormir.','Rotinas com horários prontos para 5 a 6 meses, 7 a 9 meses, 10 a 12 meses e 13 a 24 meses.','A soneca que "dura 5 minutos e já acorda", as transições de 3 para 2 e de 2 para 1 soneca, e a creche.']),pra:(R.soneca!=='ok'||R.desafio==='soneca')?'Importante para vocês':''},
+  {n:3,b:'Módulo 3: Regressões e imprevistos',c:ul(['A regra de ouro: durante o imprevisto você acolhe, depois volta ao plano.','Saltos, dentes, doença e ansiedade de separação.','Para quem "dormia a noite toda e agora acorda 5, 6 vezes". É aqui que quase todo mundo desiste. Você vai saber o que fazer.']),pra:R.desafio==='regressao'?'Prioridade para vocês':''},
+  {n:'✎',b:'Caderno de exercícios',c:'<p>Diário de 3 dias para enxergar o padrão do seu bebê, e as folhas para montar o plano da rotina e o plano da noite. Você sai da leitura com o seu plano escrito, não com mais teoria.</p>',pra:''},
+  {n:'+',b:'Bônus: Sono de 2 a 4 anos',c:'<p>Para quando ele crescer, ou para o irmão mais velho que ainda transforma a hora de dormir numa guerra.</p>',pra:idade==='2-4'?'Seu foco principal':'',bonus:1}
  ];
- $('r-mods').innerHTML=mods.map(m=>'<div class="mod'+(m.bonus?' bonus':'')+'"><div class="n">'+m.n+'</div><div><b>'+(m.bonus?'':'Módulo '+m.n+': ')+m.b+'</b><p>'+m.p+'</p>'+(m.pra?'<span class="pra">'+m.pra+'</span>':'')+'</div></div>').join('');
+ $('r-mods').innerHTML=mods.map(m=>'<div class="mod'+(m.bonus?' bonus':'')+'"><div class="n">'+m.n+'</div><div><b>'+m.b+'</b>'+m.c+(m.pra?'<span class="pra">'+m.pra+'</span>':'')+'</div></div>').join('');
  tela('t-res');S.completo();
  document.querySelectorAll('#t-res > .rev').forEach(r=>{r.classList.remove('on');void r.offsetWidth;r.classList.add('on')});
  ev('QuizConcluido',{idade:idade});try{window.fbq&&fbq('track','Lead')}catch(e){}
